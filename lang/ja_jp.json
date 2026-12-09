@@ -292,6 +292,9 @@
   "collective.entityinformation.message.giveninformationstick": "情報の棒が与えられました！",
   "collective.entityinformation.message.msg": "---- %s:",
 
+  "_comment_modname_extendedcreativeinventory": "Extended Creative Inventory",
+  "collective.extendedcreativeinventory.itemgroup.extended": "拡張",
+
   "_comment_modname_fullbrightnesstoggle": "Full Brightness Toggle",
   "collective.fullbrightnesstoggle.key.togglebrightness": "最大の明るさを切り替え",
 

@@ -292,6 +292,9 @@
   "collective.entityinformation.message.giveninformationstick": "Вы атрымалі Інфармацыйную палку!",
   "collective.entityinformation.message.msg": "---- %s:",
 
+  "_comment_modname_extendedcreativeinventory": "Extended Creative Inventory",
+  "collective.extendedcreativeinventory.itemgroup.extended": "Пашыраны",
+
   "_comment_modname_fullbrightnesstoggle": "Full Brightness Toggle",
   "collective.fullbrightnesstoggle.key.togglebrightness": "Пераключыць поўную яркасць",
 

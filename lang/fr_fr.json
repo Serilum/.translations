@@ -292,6 +292,9 @@
   "collective.entityinformation.message.giveninformationstick": "Vous avez reçu le Bâton d'information !",
   "collective.entityinformation.message.msg": "---- %s :",
 
+  "_comment_modname_extendedcreativeinventory": "Extended Creative Inventory",
+  "collective.extendedcreativeinventory.itemgroup.extended": "Étendu",
+
   "_comment_modname_fullbrightnesstoggle": "Full Brightness Toggle",
   "collective.fullbrightnesstoggle.key.togglebrightness": "Activer la luminosité maximale",
 

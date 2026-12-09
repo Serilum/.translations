@@ -292,6 +292,9 @@
   "collective.entityinformation.message.giveninformationstick": "Dobio si Štap informacija!",
   "collective.entityinformation.message.msg": "---- %s:",
 
+  "_comment_modname_extendedcreativeinventory": "Extended Creative Inventory",
+  "collective.extendedcreativeinventory.itemgroup.extended": "Prošireni",
+
   "_comment_modname_fullbrightnesstoggle": "Full Brightness Toggle",
   "collective.fullbrightnesstoggle.key.togglebrightness": "Uključi/isključi punu svjetlinu",
 
