@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "max.",
   "collective.collective.gui.min": "min.",
   "collective.collective.gui.new": "Nouă",
+  "collective.collective.gui.nolimit": "Nelimitat",
   "collective.collective.gui.old": "Anterioară",
   "collective.collective.gui.serverconfig": "Configurația serverului",
   "collective.collective.gui.serverconfigtitle": "Configurare %s pe server",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Sugestii",
   "collective.collective.gui.support": "Susține-mă",
   "collective.collective.gui.tooltips": "Descrierile configurației: %s",
+  "collective.collective.gui.usemyposition": "Folosește poziția mea",
   "collective.collective.gui.value": "Valoare",
   "collective.collective.gui.weight": "Pondere",
   "collective.collective.gui.weightshare": "Se alege în %s%% din cazuri",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Părăsești stația și te materializezi înapoi pe planetă.",
   "item.voidvanguards.orbital_transponder.lore": "Un far care se fixează pe Stația Vanguard.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Te teleportezi cu succes pe Stația Vanguard.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Nu reușești să prinzi semnal."
+  "item.voidvanguards.orbital_transponder.useUnable": "Nu reușești să prinzi semnal.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Te apropii de frontiera lumii!",
+  "collective.worldborder.message.hit": "Ai atins frontiera lumii și ai fost teleportat înăuntru!",
+  "collective.worldborder.message.loop": "Ai atins frontiera lumii și ai făcut ocolul lumii!"
 }

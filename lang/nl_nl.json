@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "max.",
   "collective.collective.gui.min": "min.",
   "collective.collective.gui.new": "Nieuw",
+  "collective.collective.gui.nolimit": "Onbeperkt",
   "collective.collective.gui.old": "Oud",
   "collective.collective.gui.serverconfig": "Serverconfiguratie",
   "collective.collective.gui.serverconfigtitle": "Serverconfiguratie van %s",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Suggesties",
   "collective.collective.gui.support": "Steun me",
   "collective.collective.gui.tooltips": "Tekstballonnen voor configuratie: %s",
+  "collective.collective.gui.usemyposition": "Mijn positie gebruiken",
   "collective.collective.gui.value": "Waarde",
   "collective.collective.gui.weight": "Gewicht",
   "collective.collective.gui.weightshare": "Wordt in %s%% van de gevallen gekozen",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Je verlaat het station en materialiseert terug op de planeet.",
   "item.voidvanguards.orbital_transponder.lore": "Een baken dat zich vergrendelt op het Vanguard-station.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Je beamt succesvol naar het Vanguard-station.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Je krijgt geen signaal."
+  "item.voidvanguards.orbital_transponder.useUnable": "Je krijgt geen signaal.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Je nadert de wereldgrens!",
+  "collective.worldborder.message.hit": "Je hebt de wereldgrens bereikt en bent naar binnen geteleporteerd!",
+  "collective.worldborder.message.loop": "Je hebt de wereldgrens bereikt en bent rond de wereld gegaan!"
 }

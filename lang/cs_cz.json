@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "max.",
   "collective.collective.gui.min": "min.",
   "collective.collective.gui.new": "Nová",
+  "collective.collective.gui.nolimit": "Bez omezení",
   "collective.collective.gui.old": "Původní",
   "collective.collective.gui.serverconfig": "Konfigurace serveru",
   "collective.collective.gui.serverconfigtitle": "Konfigurace %s na serveru",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Návrhy",
   "collective.collective.gui.support": "Podpoř mě",
   "collective.collective.gui.tooltips": "Popisky konfigurace: %s",
+  "collective.collective.gui.usemyposition": "Použít mou polohu",
   "collective.collective.gui.value": "Hodnota",
   "collective.collective.gui.weight": "Váha",
   "collective.collective.gui.weightshare": "Vybírá se v %s %% případů",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Opustíš stanici a zhmotníš se zpět na planetě.",
   "item.voidvanguards.orbital_transponder.lore": "Maják, který se zaměří na Stanici Vanguardů.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Úspěšně se přeneseš na Stanici Vanguardů.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Nedaří se ti zachytit signál."
+  "item.voidvanguards.orbital_transponder.useUnable": "Nedaří se ti zachytit signál.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Blížíš se k hranici světa!",
+  "collective.worldborder.message.hit": "Narazil jsi na hranici světa a byl jsi teleportován dovnitř!",
+  "collective.worldborder.message.loop": "Narazil jsi na hranici světa a obešel jsi celý svět dokola!"
 }

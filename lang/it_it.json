@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "max",
   "collective.collective.gui.min": "min",
   "collective.collective.gui.new": "Nuovo",
+  "collective.collective.gui.nolimit": "Nessun limite",
   "collective.collective.gui.old": "Precedente",
   "collective.collective.gui.serverconfig": "Configurazione del server",
   "collective.collective.gui.serverconfigtitle": "Configurazione di %s sul server",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Suggerimenti",
   "collective.collective.gui.support": "Sostienimi",
   "collective.collective.gui.tooltips": "Descrizioni della configurazione: %s",
+  "collective.collective.gui.usemyposition": "Usa la mia posizione",
   "collective.collective.gui.value": "Valore",
   "collective.collective.gui.weight": "Peso",
   "collective.collective.gui.weightshare": "Scelto nel %s%% dei casi",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Lasci la stazione e ti materializzi di nuovo sul pianeta.",
   "item.voidvanguards.orbital_transponder.lore": "Un faro che si aggancia alla Stazione Vanguard.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Ti teletrasporti con successo sulla Stazione Vanguard.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Non riesci a captare alcun segnale."
+  "item.voidvanguards.orbital_transponder.useUnable": "Non riesci a captare alcun segnale.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Ti stai avvicinando al confine del mondo!",
+  "collective.worldborder.message.hit": "Hai raggiunto il confine del mondo e sei stato teletrasportato all'interno!",
+  "collective.worldborder.message.loop": "Hai raggiunto il confine del mondo e hai fatto il giro del mondo!"
 }

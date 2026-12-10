@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "tối đa",
   "collective.collective.gui.min": "tối thiểu",
   "collective.collective.gui.new": "Mới",
+  "collective.collective.gui.nolimit": "Không giới hạn",
   "collective.collective.gui.old": "Cũ",
   "collective.collective.gui.serverconfig": "Cấu hình máy chủ",
   "collective.collective.gui.serverconfigtitle": "Cấu hình %s trên máy chủ",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Gợi ý",
   "collective.collective.gui.support": "Ủng hộ tôi",
   "collective.collective.gui.tooltips": "Chú giải cấu hình: %s",
+  "collective.collective.gui.usemyposition": "Sử dụng vị trí của tôi",
   "collective.collective.gui.value": "Giá trị",
   "collective.collective.gui.weight": "Trọng số",
   "collective.collective.gui.weightshare": "Được chọn trong %s%% số lần",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Bạn rời khỏi trạm, và hiện hình trở lại trên hành tinh.",
   "item.voidvanguards.orbital_transponder.lore": "Một ngọn hải đăng dẫn đường khóa vào Trạm Vanguard.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Bạn dịch chuyển thành công lên Trạm Vanguard.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Bạn không thể bắt được tín hiệu."
+  "item.voidvanguards.orbital_transponder.useUnable": "Bạn không thể bắt được tín hiệu.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Bạn đang tiến gần đến biên giới thế giới!",
+  "collective.worldborder.message.hit": "Bạn đã chạm vào biên giới thế giới và được dịch chuyển vào bên trong!",
+  "collective.worldborder.message.loop": "Bạn đã chạm vào biên giới thế giới và đã đi một vòng quanh thế giới!"
 }

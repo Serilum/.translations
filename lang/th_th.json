@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "สูงสุด",
   "collective.collective.gui.min": "ต่ำสุด",
   "collective.collective.gui.new": "ใหม่",
+  "collective.collective.gui.nolimit": "ไม่จำกัด",
   "collective.collective.gui.old": "เดิม",
   "collective.collective.gui.serverconfig": "การตั้งค่าเซิร์ฟเวอร์",
   "collective.collective.gui.serverconfigtitle": "การตั้งค่า %s บนเซิร์ฟเวอร์",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "แนะนำ",
   "collective.collective.gui.support": "สนับสนุนฉัน",
   "collective.collective.gui.tooltips": "คำแนะนำเครื่องมือของการตั้งค่า: %s",
+  "collective.collective.gui.usemyposition": "ใช้ตำแหน่งของฉัน",
   "collective.collective.gui.value": "ค่า",
   "collective.collective.gui.weight": "น้ำหนัก",
   "collective.collective.gui.weightshare": "ถูกเลือกใน %s%% ของการสุ่ม",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "คุณออกจากสถานี และปรากฏกายกลับมาบนดาวเคราะห์",
   "item.voidvanguards.orbital_transponder.lore": "ประภาคารที่ล็อกเป้าไปยังสถานีแวนการ์ด",
   "item.voidvanguards.orbital_transponder.useSuccess": "คุณเทเลพอร์ตขึ้นไปยังสถานีแวนการ์ดได้สำเร็จ",
-  "item.voidvanguards.orbital_transponder.useUnable": "คุณไม่สามารถรับสัญญาณได้"
+  "item.voidvanguards.orbital_transponder.useUnable": "คุณไม่สามารถรับสัญญาณได้",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "คุณกำลังเข้าใกล้ขอบโลก!",
+  "collective.worldborder.message.hit": "คุณชนขอบโลกและถูกเทเลพอร์ตกลับเข้าด้านใน!",
+  "collective.worldborder.message.loop": "คุณชนขอบโลกและวนรอบโลกไปหนึ่งรอบ!"
 }

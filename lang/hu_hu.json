@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "max.",
   "collective.collective.gui.min": "min.",
   "collective.collective.gui.new": "Új",
+  "collective.collective.gui.nolimit": "Korlátlan",
   "collective.collective.gui.old": "Régi",
   "collective.collective.gui.serverconfig": "Szerver konfigurációja",
   "collective.collective.gui.serverconfigtitle": "%s konfigurációja a szerveren",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Javaslatok",
   "collective.collective.gui.support": "Támogass",
   "collective.collective.gui.tooltips": "Konfigurációs eszközleírások: %s",
+  "collective.collective.gui.usemyposition": "Pozícióm használata",
   "collective.collective.gui.value": "Érték",
   "collective.collective.gui.weight": "Súly",
   "collective.collective.gui.weightshare": "A sorsolások %s%%-a",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Elhagyod az állomást, és visszamaterializálódsz a bolygón.",
   "item.voidvanguards.orbital_transponder.lore": "Egy irányjeladó, amely a Vanguard-állomásra áll rá.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Sikeresen felsugárzod magad a Vanguard-állomásra.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Nem tudsz jelet fogni."
+  "item.voidvanguards.orbital_transponder.useUnable": "Nem tudsz jelet fogni.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Közeledsz a világhatárhoz!",
+  "collective.worldborder.message.hit": "Elérted a világhatárt, és a határon belülre teleportáltak!",
+  "collective.worldborder.message.loop": "Elérted a világhatárt, és megkerülted a világot!"
 }

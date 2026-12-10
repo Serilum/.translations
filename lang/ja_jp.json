@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "最大",
   "collective.collective.gui.min": "最小",
   "collective.collective.gui.new": "新しい色",
+  "collective.collective.gui.nolimit": "無制限",
   "collective.collective.gui.old": "元の色",
   "collective.collective.gui.serverconfig": "サーバーの設定",
   "collective.collective.gui.serverconfigtitle": "%s のサーバー設定",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "候補",
   "collective.collective.gui.support": "支援する",
   "collective.collective.gui.tooltips": "設定のツールチップ: %s",
+  "collective.collective.gui.usemyposition": "現在位置を使用",
   "collective.collective.gui.value": "値",
   "collective.collective.gui.weight": "重み",
   "collective.collective.gui.weightshare": "抽選の %s%% で選ばれます",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "あなたはステーションを離れ、惑星上に再び姿を現します。",
   "item.voidvanguards.orbital_transponder.lore": "ヴァンガードステーションに照準を合わせるビーコン。",
   "item.voidvanguards.orbital_transponder.useSuccess": "あなたは無事にヴァンガードステーションへ転送されます。",
-  "item.voidvanguards.orbital_transponder.useUnable": "信号を受信できません。"
+  "item.voidvanguards.orbital_transponder.useUnable": "信号を受信できません。",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "ワールドボーダーに近づいています！",
+  "collective.worldborder.message.hit": "ワールドボーダーに到達し、内側にテレポートされました！",
+  "collective.worldborder.message.loop": "ワールドボーダーに到達し、ワールドを一周しました！"
 }

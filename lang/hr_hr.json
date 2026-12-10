@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "maks.",
   "collective.collective.gui.min": "min.",
   "collective.collective.gui.new": "Nova",
+  "collective.collective.gui.nolimit": "Bez ograničenja",
   "collective.collective.gui.old": "Prethodna",
   "collective.collective.gui.serverconfig": "Konfiguracija poslužitelja",
   "collective.collective.gui.serverconfigtitle": "Konfiguracija za %s na poslužitelju",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Prijedlozi",
   "collective.collective.gui.support": "Podrži me",
   "collective.collective.gui.tooltips": "Opisi konfiguracije: %s",
+  "collective.collective.gui.usemyposition": "Koristi moj položaj",
   "collective.collective.gui.value": "Vrijednost",
   "collective.collective.gui.weight": "Težina",
   "collective.collective.gui.weightshare": "Odabire se u %s%% slučajeva",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Napuštaš stanicu i materijaliziraš se natrag na planetu.",
   "item.voidvanguards.orbital_transponder.lore": "Svjetionik koji se zaključava na Vanguardsku stanicu.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Uspješno se teleportiraš na Vanguardsku stanicu.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Ne uspijevaš uhvatiti signal."
+  "item.voidvanguards.orbital_transponder.useUnable": "Ne uspijevaš uhvatiti signal.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Približavaš se granici svijeta!",
+  "collective.worldborder.message.hit": "Dosegnuo si granicu svijeta i teleportiran si unutra!",
+  "collective.worldborder.message.loop": "Dosegnuo si granicu svijeta i obišao cijeli svijet!"
 }

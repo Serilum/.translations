@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "máx.",
   "collective.collective.gui.min": "mín.",
   "collective.collective.gui.new": "Nova",
+  "collective.collective.gui.nolimit": "Ilimitado",
   "collective.collective.gui.old": "Anterior",
   "collective.collective.gui.serverconfig": "Configuração do servidor",
   "collective.collective.gui.serverconfigtitle": "Configuração de %s no servidor",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Sugestões",
   "collective.collective.gui.support": "Me apoie",
   "collective.collective.gui.tooltips": "Descrições da configuração: %s",
+  "collective.collective.gui.usemyposition": "Usar minha posição",
   "collective.collective.gui.value": "Valor",
   "collective.collective.gui.weight": "Peso",
   "collective.collective.gui.weightshare": "Escolhido em %s%% dos sorteios",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Você deixa a estação e se materializa de volta no planeta.",
   "item.voidvanguards.orbital_transponder.lore": "Um sinalizador que se fixa na Estação Vanguard.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Você se teletransporta com sucesso para a Estação Vanguard.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Você não consegue obter sinal."
+  "item.voidvanguards.orbital_transponder.useUnable": "Você não consegue obter sinal.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Você está se aproximando da barreira do mundo!",
+  "collective.worldborder.message.hit": "Você atingiu a barreira do mundo e foi teletransportado para dentro!",
+  "collective.worldborder.message.loop": "Você atingiu a barreira do mundo e deu a volta ao mundo!"
 }

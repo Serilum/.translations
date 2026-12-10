@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "макс.",
   "collective.collective.gui.min": "мін.",
   "collective.collective.gui.new": "Новий",
+  "collective.collective.gui.nolimit": "Без обмежень",
   "collective.collective.gui.old": "Попередній",
   "collective.collective.gui.serverconfig": "Конфігурація сервера",
   "collective.collective.gui.serverconfigtitle": "Конфігурація %s на сервері",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Пропозиції",
   "collective.collective.gui.support": "Підтримайте мене",
   "collective.collective.gui.tooltips": "Підказки конфігурації: %s",
+  "collective.collective.gui.usemyposition": "Використати мою позицію",
   "collective.collective.gui.value": "Значення",
   "collective.collective.gui.weight": "Вага",
   "collective.collective.gui.weightshare": "Обирається в %s%% випадків",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Ви покидаєте станцію й матеріалізуєтесь назад на планеті.",
   "item.voidvanguards.orbital_transponder.lore": "Маяк, що націлюється на Станцію Авангарду.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Ви успішно телепортуєтеся на Станцію Авангарду.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Вам не вдається спіймати сигнал."
+  "item.voidvanguards.orbital_transponder.useUnable": "Вам не вдається спіймати сигнал.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Ви наближаєтеся до меж світу!",
+  "collective.worldborder.message.hit": "Ви досягли меж світу й були телепортовані всередину!",
+  "collective.worldborder.message.loop": "Ви досягли меж світу й здійснили навколосвітню подорож!"
 }

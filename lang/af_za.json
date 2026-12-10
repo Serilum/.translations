@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "maks.",
   "collective.collective.gui.min": "min.",
   "collective.collective.gui.new": "Nuut",
+  "collective.collective.gui.nolimit": "Onbeperk",
   "collective.collective.gui.old": "Oud",
   "collective.collective.gui.serverconfig": "Bedienerkonfigurasie",
   "collective.collective.gui.serverconfigtitle": "Bedienerkonfigurasie vir %s",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Voorstelle",
   "collective.collective.gui.support": "Ondersteun my",
   "collective.collective.gui.tooltips": "Gereedskapstippe vir konfigurasie: %s",
+  "collective.collective.gui.usemyposition": "Gebruik my posisie",
   "collective.collective.gui.value": "Waarde",
   "collective.collective.gui.weight": "Gewig",
   "collective.collective.gui.weightshare": "Word in %s%% van die gevalle gekies",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Jy verlaat die stasie en materialiseer terug op die planeet.",
   "item.voidvanguards.orbital_transponder.lore": "'n Baken wat op die Vanguard-stasie vasslot.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Jy straal suksesvol na die Vanguard-stasie.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Jy kan nie 'n sein kry nie."
+  "item.voidvanguards.orbital_transponder.useUnable": "Jy kan nie 'n sein kry nie.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Jy kom naby die wêreldgrens!",
+  "collective.worldborder.message.hit": "Jy het die wêreldgrens bereik en is na binne geteleporteer!",
+  "collective.worldborder.message.loop": "Jy het die wêreldgrens bereik en het om die wêreld gereis!"
 }

@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "maks.",
   "collective.collective.gui.min": "min.",
   "collective.collective.gui.new": "Uusi",
+  "collective.collective.gui.nolimit": "Rajaton",
   "collective.collective.gui.old": "Vanha",
   "collective.collective.gui.serverconfig": "Palvelimen asetukset",
   "collective.collective.gui.serverconfigtitle": "Palvelimen asetukset: %s",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Ehdotukset",
   "collective.collective.gui.support": "Tue minua",
   "collective.collective.gui.tooltips": "Asetusten vinkit: %s",
+  "collective.collective.gui.usemyposition": "Käytä sijaintiani",
   "collective.collective.gui.value": "Arvo",
   "collective.collective.gui.weight": "Paino",
   "collective.collective.gui.weightshare": "Valitaan %s%%:ssa tapauksista",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Poistut asemalta ja materialisoidut takaisin planeetalle.",
   "item.voidvanguards.orbital_transponder.lore": "Majakka, joka lukittuu Vanguard-asemaan.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Teleportaudut onnistuneesti Vanguard-asemalle.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Et saa signaalia."
+  "item.voidvanguards.orbital_transponder.useUnable": "Et saa signaalia.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Lähestyt maailman rajaa!",
+  "collective.worldborder.message.hit": "Osuit maailman rajaan ja sinut teleportattiin sisäpuolelle!",
+  "collective.worldborder.message.loop": "Osuit maailman rajaan ja kiersit maailman ympäri!"
 }

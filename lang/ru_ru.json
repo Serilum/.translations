@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "макс.",
   "collective.collective.gui.min": "мин.",
   "collective.collective.gui.new": "Новый",
+  "collective.collective.gui.nolimit": "Без ограничений",
   "collective.collective.gui.old": "Прежний",
   "collective.collective.gui.serverconfig": "Конфигурация сервера",
   "collective.collective.gui.serverconfigtitle": "Конфигурация %s на сервере",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Рекомендуемые",
   "collective.collective.gui.support": "Поддержите меня",
   "collective.collective.gui.tooltips": "Подсказки конфигурации: %s",
+  "collective.collective.gui.usemyposition": "Использовать мою позицию",
   "collective.collective.gui.value": "Значение",
   "collective.collective.gui.weight": "Вес",
   "collective.collective.gui.weightshare": "Выбирается в %s%% случаев",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Вы покидаете станцию и материализуетесь обратно на планете.",
   "item.voidvanguards.orbital_transponder.lore": "Маяк, нацеленный на Станцию Авангарда.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Вы успешно телепортируетесь на Станцию Авангарда.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Вам не удаётся поймать сигнал."
+  "item.voidvanguards.orbital_transponder.useUnable": "Вам не удаётся поймать сигнал.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Вы приближаетесь к границе мира!",
+  "collective.worldborder.message.hit": "Вы достигли границы мира и были телепортированы внутрь!",
+  "collective.worldborder.message.loop": "Вы достигли границы мира и совершили кругосветное путешествие!"
 }

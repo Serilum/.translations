@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "առավ.",
   "collective.collective.gui.min": "նվազ.",
   "collective.collective.gui.new": "Նոր",
+  "collective.collective.gui.nolimit": "Անսահմանափակ",
   "collective.collective.gui.old": "Նախկին",
   "collective.collective.gui.serverconfig": "Սերվերի կարգավորումներ",
   "collective.collective.gui.serverconfigtitle": "%s կարգավորումներ սերվերում",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Առաջարկներ",
   "collective.collective.gui.support": "Աջակցեք ինձ",
   "collective.collective.gui.tooltips": "Կարգավորումների հուշումներ: %s",
+  "collective.collective.gui.usemyposition": "Օգտագործել իմ դիրքը",
   "collective.collective.gui.value": "Արժեք",
   "collective.collective.gui.weight": "Կշիռ",
   "collective.collective.gui.weightshare": "Ընտրվում է դեպքերի %s%%-ում",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Դուք լքում եք կայանը և մատերիալանում նորից մոլորակի վրա.",
   "item.voidvanguards.orbital_transponder.lore": "Փարոս, որը կողմնորոշվում է Ավանգարդ կայանին.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Դուք հաջողությամբ տեղափոխվում եք Ավանգարդ կայան.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Դուք չեք կարողանում ազդանշան ստանալ."
+  "item.voidvanguards.orbital_transponder.useUnable": "Դուք չեք կարողանում ազդանշան ստանալ.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Դուք մոտենում եք աշխարհի սահմանին!",
+  "collective.worldborder.message.hit": "Դուք հասաք աշխարհի սահմանին և տեղափոխվեցիք ներս!",
+  "collective.worldborder.message.loop": "Դուք հասաք աշխարհի սահմանին և պտույտ կատարեցիք աշխարհի շուրջը!"
 }

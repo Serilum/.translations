@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "uchaf",
   "collective.collective.gui.min": "isaf",
   "collective.collective.gui.new": "Newydd",
+  "collective.collective.gui.nolimit": "Diderfyn",
   "collective.collective.gui.old": "Hen",
   "collective.collective.gui.serverconfig": "Cyfluniad y gweinydd",
   "collective.collective.gui.serverconfigtitle": "Cyfluniad %s ar y gweinydd",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Awgrymiadau",
   "collective.collective.gui.support": "Cefnogwch fi",
   "collective.collective.gui.tooltips": "Esboniadau cyfluniad: %s",
+  "collective.collective.gui.usemyposition": "Defnyddio fy lleoliad",
   "collective.collective.gui.value": "Gwerth",
   "collective.collective.gui.weight": "Pwysau",
   "collective.collective.gui.weightshare": "Dewisir mewn %s%% o achosion",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Rydych yn gadael yr orsaf, ac yn ymffurfio'n ôl ar y blaned.",
   "item.voidvanguards.orbital_transponder.lore": "Goleufa sy'n cloi ar Orsaf Vanguard.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Rydych yn pelydru'n llwyddiannus i Orsaf Vanguard.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Nid ydych yn gallu cael signal."
+  "item.voidvanguards.orbital_transponder.useUnable": "Nid ydych yn gallu cael signal.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Rydych yn agosáu at ffin y byd!",
+  "collective.worldborder.message.hit": "Rydych wedi cyrraedd ffin y byd, ac wedi cael eich telegludo i'r tu mewn!",
+  "collective.worldborder.message.loop": "Rydych wedi cyrraedd ffin y byd, ac wedi mynd o amgylch y byd!"
 }

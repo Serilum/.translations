@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "حداکثر",
   "collective.collective.gui.min": "حداقل",
   "collective.collective.gui.new": "جدید",
+  "collective.collective.gui.nolimit": "نامحدود",
   "collective.collective.gui.old": "قبلی",
   "collective.collective.gui.serverconfig": "پیکربندی سرور",
   "collective.collective.gui.serverconfigtitle": "پیکربندی %s روی سرور",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "پیشنهادها",
   "collective.collective.gui.support": "از من حمایت کنید",
   "collective.collective.gui.tooltips": "راهنمای ابزار پیکربندی: %s",
+  "collective.collective.gui.usemyposition": "استفاده از موقعیت من",
   "collective.collective.gui.value": "مقدار",
   "collective.collective.gui.weight": "وزن",
   "collective.collective.gui.weightshare": "در %s%% موارد انتخاب می‌شود",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "ایستگاه را ترک می‌کنی و دوباره روی سیاره پدیدار می‌شوی.",
   "item.voidvanguards.orbital_transponder.lore": "یک فانوس راهنما که روی ایستگاه Vanguard قفل می‌شود.",
   "item.voidvanguards.orbital_transponder.useSuccess": "با موفقیت به ایستگاه Vanguard منتقل می‌شوی.",
-  "item.voidvanguards.orbital_transponder.useUnable": "نمی‌توانی سیگنالی دریافت کنی."
+  "item.voidvanguards.orbital_transponder.useUnable": "نمی‌توانی سیگنالی دریافت کنی.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "به مرز دنیا نزدیک می‌شوید!",
+  "collective.worldborder.message.hit": "به مرز دنیا رسیدید و به داخل تلپورت شدید!",
+  "collective.worldborder.message.loop": "به مرز دنیا رسیدید و دور دنیا را چرخیدید!"
 }

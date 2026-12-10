@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "hám.",
   "collective.collective.gui.min": "lágm.",
   "collective.collective.gui.new": "Nýr",
+  "collective.collective.gui.nolimit": "Ótakmarkað",
   "collective.collective.gui.old": "Fyrri",
   "collective.collective.gui.serverconfig": "Stillingar netþjóns",
   "collective.collective.gui.serverconfigtitle": "Stillingar netþjóns fyrir %s",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Tillögur",
   "collective.collective.gui.support": "Styddu mig",
   "collective.collective.gui.tooltips": "Tækjahjálp stillinga: %s",
+  "collective.collective.gui.usemyposition": "Nota staðsetningu mína",
   "collective.collective.gui.value": "Gildi",
   "collective.collective.gui.weight": "Vægi",
   "collective.collective.gui.weightshare": "Valið í %s%% tilvika",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Þú yfirgefur stöðina og birtist aftur á plánetunni.",
   "item.voidvanguards.orbital_transponder.lore": "Leiðarljós sem læsist á Vanguard-stöðina.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Þú geislar þér með góðum árangri yfir á Vanguard-stöðina.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Þú nærð ekki sambandi."
+  "item.voidvanguards.orbital_transponder.useUnable": "Þú nærð ekki sambandi.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Þú nálgast jaðar heimsins!",
+  "collective.worldborder.message.hit": "Þú hefur náð jaðri heimsins og verið fjarfluttur aftur inn!",
+  "collective.worldborder.message.loop": "Þú hefur náð jaðri heimsins og farið hringinn í kringum heiminn!"
 }

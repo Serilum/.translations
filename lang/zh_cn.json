@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "最大",
   "collective.collective.gui.min": "最小",
   "collective.collective.gui.new": "新颜色",
+  "collective.collective.gui.nolimit": "无限制",
   "collective.collective.gui.old": "原颜色",
   "collective.collective.gui.serverconfig": "服务器配置",
   "collective.collective.gui.serverconfigtitle": "%s 服务器配置",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "建议",
   "collective.collective.gui.support": "支持我",
   "collective.collective.gui.tooltips": "配置提示框：%s",
+  "collective.collective.gui.usemyposition": "使用我的位置",
   "collective.collective.gui.value": "值",
   "collective.collective.gui.weight": "权重",
   "collective.collective.gui.weightshare": "占抽取次数的 %s%%",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "你离开了空间站，重新具现在这颗星球上。",
   "item.voidvanguards.orbital_transponder.lore": "一台锁定先锋空间站的信标。",
   "item.voidvanguards.orbital_transponder.useSuccess": "你成功传送到了先锋空间站。",
-  "item.voidvanguards.orbital_transponder.useUnable": "你无法获取到信号。"
+  "item.voidvanguards.orbital_transponder.useUnable": "你无法获取到信号。",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "你正在接近世界边界！",
+  "collective.worldborder.message.hit": "你已到达世界边界，并被传送回了内侧！",
+  "collective.worldborder.message.loop": "你已到达世界边界，并绕着世界转了一圈！"
 }

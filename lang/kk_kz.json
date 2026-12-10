@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "макс.",
   "collective.collective.gui.min": "мин.",
   "collective.collective.gui.new": "Жаңа",
+  "collective.collective.gui.nolimit": "Шексіз",
   "collective.collective.gui.old": "Бұрынғы",
   "collective.collective.gui.serverconfig": "Сервер баптаулары",
   "collective.collective.gui.serverconfigtitle": "Сервердегі %s баптаулары",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Ұсыныстар",
   "collective.collective.gui.support": "Мені қолдаңыз",
   "collective.collective.gui.tooltips": "Баптау кеңестері: %s",
+  "collective.collective.gui.usemyposition": "Позициямды қолдану",
   "collective.collective.gui.value": "Мән",
   "collective.collective.gui.weight": "Салмақ",
   "collective.collective.gui.weightshare": "Жағдайлардың %s%%-ында таңдалады",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Станциядан кетіп, қайтадан планетада пайда боласыз.",
   "item.voidvanguards.orbital_transponder.lore": "Vanguard станциясына бағытталатын шамшырақ.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Vanguard станциясына сәтті телепорттандыңыз.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Сигнал ала алмай тұрсыз."
+  "item.voidvanguards.orbital_transponder.useUnable": "Сигнал ала алмай тұрсыз.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Әлем шекарасына жақындап қалдыңыз!",
+  "collective.worldborder.message.hit": "Әлем шекарасына жетіп, ішке телепорттандыңыз!",
+  "collective.worldborder.message.loop": "Әлем шекарасына жетіп, әлемді айналып шықтыңыз!"
 }

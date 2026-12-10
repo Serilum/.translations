@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "μέγ.",
   "collective.collective.gui.min": "ελάχ.",
   "collective.collective.gui.new": "Νέο",
+  "collective.collective.gui.nolimit": "Χωρίς όριο",
   "collective.collective.gui.old": "Προηγούμενο",
   "collective.collective.gui.serverconfig": "Ρυθμίσεις διακομιστή",
   "collective.collective.gui.serverconfigtitle": "Ρυθμίσεις %s στον διακομιστή",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Προτάσεις",
   "collective.collective.gui.support": "Στήριξέ με",
   "collective.collective.gui.tooltips": "Υπομνήσεις ρυθμίσεων: %s",
+  "collective.collective.gui.usemyposition": "Χρήση της θέσης μου",
   "collective.collective.gui.value": "Τιμή",
   "collective.collective.gui.weight": "Βάρος",
   "collective.collective.gui.weightshare": "Επιλέγεται στο %s%% των περιπτώσεων",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Εγκαταλείπεις τον σταθμό, και υλοποιείσαι ξανά στον πλανήτη.",
   "item.voidvanguards.orbital_transponder.lore": "Ένας φάρος που κλειδώνει στον Σταθμό των Vanguard.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Τηλεμεταφέρεσαι με επιτυχία στον Σταθμό των Vanguard.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Δεν μπορείς να πιάσεις σήμα."
+  "item.voidvanguards.orbital_transponder.useUnable": "Δεν μπορείς να πιάσεις σήμα.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Πλησιάζεις τα σύνορα του κόσμου!",
+  "collective.worldborder.message.hit": "Έφτασες στα σύνορα του κόσμου και τηλεμεταφέρθηκες στο εσωτερικό!",
+  "collective.worldborder.message.loop": "Έφτασες στα σύνορα του κόσμου και έκανες τον γύρο του κόσμου!"
 }

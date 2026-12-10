@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "maks",
   "collective.collective.gui.min": "min",
   "collective.collective.gui.new": "Uus",
+  "collective.collective.gui.nolimit": "Piiramatu",
   "collective.collective.gui.old": "Vana",
   "collective.collective.gui.serverconfig": "Serveri seadistus",
   "collective.collective.gui.serverconfigtitle": "%s seadistus serveris",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Soovitused",
   "collective.collective.gui.support": "Toeta mind",
   "collective.collective.gui.tooltips": "Seadistuse näpunäited: %s",
+  "collective.collective.gui.usemyposition": "Kasuta minu asukohta",
   "collective.collective.gui.value": "Väärtus",
   "collective.collective.gui.weight": "Kaal",
   "collective.collective.gui.weightshare": "Valitakse %s%% juhtudest",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Sa lahkud jaamast ja materialiseerud tagasi planeedile.",
   "item.voidvanguards.orbital_transponder.lore": "Majakas, mis lukustub Vanguardi jaamale.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Sa siirdud edukalt Vanguardi jaama.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Sa ei saa signaali kätte."
+  "item.voidvanguards.orbital_transponder.useUnable": "Sa ei saa signaali kätte.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Lähened maailmapiirile!",
+  "collective.worldborder.message.hit": "Jõudsid maailmapiirini ja sind teleporteeriti tagasi sisse!",
+  "collective.worldborder.message.loop": "Jõudsid maailmapiirini ja tegid tiiru ümber maailma!"
 }

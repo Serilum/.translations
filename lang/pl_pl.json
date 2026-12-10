@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "maks.",
   "collective.collective.gui.min": "min.",
   "collective.collective.gui.new": "Nowy",
+  "collective.collective.gui.nolimit": "Bez limitu",
   "collective.collective.gui.old": "Poprzedni",
   "collective.collective.gui.serverconfig": "Konfiguracja serwera",
   "collective.collective.gui.serverconfigtitle": "Konfiguracja %s na serwerze",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Sugestie",
   "collective.collective.gui.support": "Wesprzyj mnie",
   "collective.collective.gui.tooltips": "Etykiety konfiguracji: %s",
+  "collective.collective.gui.usemyposition": "Użyj mojego położenia",
   "collective.collective.gui.value": "Wartość",
   "collective.collective.gui.weight": "Waga",
   "collective.collective.gui.weightshare": "%s%% losowań",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Opuszczasz stację i materializujesz się z powrotem na planecie.",
   "item.voidvanguards.orbital_transponder.lore": "Latarnia, która namierza Stację Vanguard.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Pomyślnie przenosisz się na Stację Vanguard.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Nie możesz złapać sygnału."
+  "item.voidvanguards.orbital_transponder.useUnable": "Nie możesz złapać sygnału.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Zbliżasz się do granicy świata!",
+  "collective.worldborder.message.hit": "Dotarłeś do granicy świata i przeteleportowano cię do środka!",
+  "collective.worldborder.message.loop": "Dotarłeś do granicy świata i okrążyłeś cały świat!"
 }

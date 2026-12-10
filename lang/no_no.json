@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "maks.",
   "collective.collective.gui.min": "min.",
   "collective.collective.gui.new": "Ny",
+  "collective.collective.gui.nolimit": "Ubegrenset",
   "collective.collective.gui.old": "Gammel",
   "collective.collective.gui.serverconfig": "Serverkonfigurasjon",
   "collective.collective.gui.serverconfigtitle": "Serverkonfigurasjon for %s",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Forslag",
   "collective.collective.gui.support": "Støtt meg",
   "collective.collective.gui.tooltips": "Verktøytips for konfigurasjon: %s",
+  "collective.collective.gui.usemyposition": "Bruk min posisjon",
   "collective.collective.gui.value": "Verdi",
   "collective.collective.gui.weight": "Vekt",
   "collective.collective.gui.weightshare": "Velges i %s%% av tilfellene",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Du forlater stasjonen og materialiserer deg tilbake på planeten.",
   "item.voidvanguards.orbital_transponder.lore": "En peilesender som låser seg til Vanguard-stasjonen.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Du teleporterer deg vellykket opp til Vanguard-stasjonen.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Du klarer ikke å få signal."
+  "item.voidvanguards.orbital_transponder.useUnable": "Du klarer ikke å få signal.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Du nærmer deg verdensbarrieren!",
+  "collective.worldborder.message.hit": "Du har truffet verdensbarrieren og blitt teleportert innenfor!",
+  "collective.worldborder.message.loop": "Du har truffet verdensbarrieren og reist verden rundt!"
 }

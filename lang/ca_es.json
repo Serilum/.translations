@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "màx.",
   "collective.collective.gui.min": "mín.",
   "collective.collective.gui.new": "Nou",
+  "collective.collective.gui.nolimit": "Il·limitat",
   "collective.collective.gui.old": "Anterior",
   "collective.collective.gui.serverconfig": "Configuració del servidor",
   "collective.collective.gui.serverconfigtitle": "Configuració de %s al servidor",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Suggeriments",
   "collective.collective.gui.support": "Dona'm suport",
   "collective.collective.gui.tooltips": "Descripcions de la configuració: %s",
+  "collective.collective.gui.usemyposition": "Fes servir la meva posició",
   "collective.collective.gui.value": "Valor",
   "collective.collective.gui.weight": "Pes",
   "collective.collective.gui.weightshare": "Es tria en el %s%% dels casos",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Surts de l'estació i et materialitzes de nou al planeta.",
   "item.voidvanguards.orbital_transponder.lore": "Un far que es fixa en l'Estació Vanguard.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Et teletransportes amb èxit a l'Estació Vanguard.",
-  "item.voidvanguards.orbital_transponder.useUnable": "No aconsegueixes captar cap senyal."
+  "item.voidvanguards.orbital_transponder.useUnable": "No aconsegueixes captar cap senyal.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "T'estàs acostant al límit del món!",
+  "collective.worldborder.message.hit": "Has arribat al límit del món i has estat teletransportat a l'interior!",
+  "collective.worldborder.message.loop": "Has arribat al límit del món i has fet la volta al món!"
 }

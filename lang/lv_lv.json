@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "maks.",
   "collective.collective.gui.min": "min.",
   "collective.collective.gui.new": "Jaunā",
+  "collective.collective.gui.nolimit": "Neierobežoti",
   "collective.collective.gui.old": "Iepriekšējā",
   "collective.collective.gui.serverconfig": "Servera konfigurācija",
   "collective.collective.gui.serverconfigtitle": "%s konfigurācija serverī",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Ieteikumi",
   "collective.collective.gui.support": "Atbalsti mani",
   "collective.collective.gui.tooltips": "Konfigurācijas rīka padomi: %s",
+  "collective.collective.gui.usemyposition": "Izmantot manu pozīciju",
   "collective.collective.gui.value": "Vērtība",
   "collective.collective.gui.weight": "Svars",
   "collective.collective.gui.weightshare": "Tiek izvēlēts %s%% gadījumu",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Tu pamet staciju un materializējies atpakaļ uz planētas.",
   "item.voidvanguards.orbital_transponder.lore": "Bāka, kas piesaistās Vanguard stacijai.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Tu veiksmīgi pārvietojies uz Vanguard staciju.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Tev neizdodas iegūt signālu."
+  "item.voidvanguards.orbital_transponder.useUnable": "Tev neizdodas iegūt signālu.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Tu tuvojies pasaules robežai!",
+  "collective.worldborder.message.hit": "Tu sasniedzi pasaules robežu, un tevi teleportēja atpakaļ iekšā!",
+  "collective.worldborder.message.loop": "Tu sasniedzi pasaules robežu un apceļoji pasauli!"
 }

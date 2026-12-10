@@ -56,6 +56,7 @@
   "collective.collective.gui.max": "max",
   "collective.collective.gui.min": "min",
   "collective.collective.gui.new": "Ny",
+  "collective.collective.gui.nolimit": "Obegränsad",
   "collective.collective.gui.old": "Gammal",
   "collective.collective.gui.serverconfig": "Serverkonfiguration",
   "collective.collective.gui.serverconfigtitle": "Serverkonfiguration för %s",
@@ -64,6 +65,7 @@
   "collective.collective.gui.suggested": "Förslag",
   "collective.collective.gui.support": "Stöd mig",
   "collective.collective.gui.tooltips": "Inforutor för konfiguration: %s",
+  "collective.collective.gui.usemyposition": "Använd min position",
   "collective.collective.gui.value": "Värde",
   "collective.collective.gui.weight": "Vikt",
   "collective.collective.gui.weightshare": "Väljs i %s %% av fallen",
@@ -816,5 +818,10 @@
   "item.voidvanguards.orbital_transponder.leaveStation": "Du lämnar stationen och materialiseras tillbaka på planeten.",
   "item.voidvanguards.orbital_transponder.lore": "En fyrbåk som låser sig på Vanguard-stationen.",
   "item.voidvanguards.orbital_transponder.useSuccess": "Du strålar framgångsrikt ombord på Vanguard-stationen.",
-  "item.voidvanguards.orbital_transponder.useUnable": "Du lyckas inte få någon signal."
+  "item.voidvanguards.orbital_transponder.useUnable": "Du lyckas inte få någon signal.",
+
+  "_comment_modname_worldborder": "World Border",
+  "collective.worldborder.message.near": "Du närmar dig världsgränsen!",
+  "collective.worldborder.message.hit": "Du har nått världsgränsen och teleporterats tillbaka in!",
+  "collective.worldborder.message.loop": "Du har nått världsgränsen och rest världen runt!"
 }
