@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "%s שחקנים התחדשו בהצלחה.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "תיק החפצים השמור '%s' נמחק בהצלחה.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "שם המלאי '%s' אינו תקין.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "המלאי שלך הוחלף בקבוצה השמורה בשם '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "באפשרותך לטעון אותו באמצעות הפקודה '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "'%s' נטען בהצלחה למלאי שלך.",
   "collective.saveandloadinventories.message.savedinventories": "מלאים שמורים: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "תיק החפצים של '%1$s' נשמר בהצלחה בשם '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "משהו השתבש בעת שמירת תוכן המלאי שלך בשם '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "משהו השתבש בעת יצירת תוכן קובץ השמירה עבור המלאי שלך.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "'%1$s' נטען בהצלחה למלאי של '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "המלאי שלך נשמר בהצלחה בשם '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "לא ניתן למצוא תיק חפצים שמור בשם '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "לא ניתן למצוא שחקן מחובר בשם '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "לא ניתן לטעון את תוכן המלאי בשם '%s'.",
 

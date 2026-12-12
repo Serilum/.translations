@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Se hizo reaparecer correctamente a %s jugador(es).",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Se borró correctamente el inventario guardado '%s'.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "El nombre de inventario '%s' no es válido.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Tu inventario se reemplazó con el preajuste llamado '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Puedes cargarlo con el comando '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Se cargó correctamente '%s' en tu inventario.",
   "collective.saveandloadinventories.message.savedinventories": "Inventarios guardados: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Se guardó correctamente el inventario de '%1$s' como '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Algo salió mal al guardar el contenido de tu inventario como '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Algo salió mal al generar el contenido del archivo de guardado de tu inventario.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Se cargó correctamente '%1$s' en el inventario de '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Se guardó correctamente tu inventario como '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "No se encontró ningún inventario guardado con el nombre '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "No se encontró ningún jugador conectado con el nombre '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "No se pudo cargar el contenido del inventario con el nombre '%s'.",
 

@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Sørget for at %s spiller(e) gjenoppsto.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Slettet det lagrede forrådet «%s».",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Forrådsnavnet «%s» er ugyldig.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Forrådet ditt er erstattet med forhåndsinnstillingen «%s».",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Du kan laste det inn med kommandoen «/loadinventory %s».",
   "collective.saveandloadinventories.message.loadedowninventory": "Lastet inn «%s» i forrådet ditt.",
   "collective.saveandloadinventories.message.savedinventories": "Lagrede forråd: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Lagret forrådet til «%1$s» som «%2$s».",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Noe gikk galt under lagring av innholdet i forrådet ditt som «%s».",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Noe gikk galt under generering av lagringsfilinnholdet for forrådet ditt.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Lastet inn «%1$s» i forrådet til «%2$s».",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Lagret forrådet ditt som «%s».",
+  "collective.saveandloadinventories.message.unablefindinventory": "Fant ikke noe lagret forråd med navnet «%s».",
   "collective.saveandloadinventories.message.unablefindonline": "Fant ingen spiller på nett med navnet «%s».",
   "collective.saveandloadinventories.message.unableloadcontent": "Kan ikke laste inn innholdet i forrådet med navnet «%s».",
 

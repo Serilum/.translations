@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "با موفقیت %s بازیکن دوباره ظاهر شدند.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "کوله پشتی ذخیره‌شده '%s' با موفقیت حذف شد.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "نام کوله پشتی '%s' نامعتبر است.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "کوله پشتی شما با پیش‌تنظیم با نام '%s' جایگزین شد.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "می‌توانید آن را با دستور '/loadinventory %s' بارگذاری کنید.",
   "collective.saveandloadinventories.message.loadedowninventory": "'%s' با موفقیت به کوله پشتی شما بارگذاری شد.",
   "collective.saveandloadinventories.message.savedinventories": "کوله‌های ذخیره‌شده: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "کوله پشتی بازیکن '%1$s' با موفقیت به‌عنوان '%2$s' ذخیره شد.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "هنگام ذخیره محتوای کوله پشتی شما به‌عنوان '%s' مشکلی پیش آمد.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "هنگام ساختن محتوای فایل ذخیره برای کوله پشتی شما مشکلی پیش آمد.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "'%1$s' با موفقیت به کوله پشتی '%2$s' بارگذاری شد.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "کوله پشتی شما با موفقیت به‌عنوان '%s' ذخیره شد.",
+  "collective.saveandloadinventories.message.unablefindinventory": "کوله پشتی ذخیره‌شده‌ای با نام '%s' یافت نشد.",
   "collective.saveandloadinventories.message.unablefindonline": "بازیکن آنلاینی با نام '%s' یافت نشد.",
   "collective.saveandloadinventories.message.unableloadcontent": "بارگذاری محتوای کوله پشتی با نام '%s' ممکن نیست.",
 

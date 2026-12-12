@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Паспяхова адроджана гульцоў: %s.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Захаваны рыштунак '%s' паспяхова выдалены.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Назва інвентара '%s' несапраўдная.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Ваш інвентар заменены прэсетам з назвай '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Вы можаце загрузіць яго камандай '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Паспяхова загружана '%s' у ваш інвентар.",
   "collective.saveandloadinventories.message.savedinventories": "Захаваныя інвентары: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Рыштунак гульца '%1$s' паспяхова захаваны як '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Нешта пайшло не так пры захаванні змесціва вашага інвентара як '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Нешта пайшло не так пры стварэнні змесціва файла захавання для вашага інвентара.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Паспяхова загружана '%1$s' у інвентар '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Ваш інвентар паспяхова захаваны як '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Не ўдалося знайсці захаваны рыштунак з назвай '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Не ўдалося знайсці анлайн-гульца з імем '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Не ўдалося загрузіць змесціва інвентара з назвай '%s'.",
 

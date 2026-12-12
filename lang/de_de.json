@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "%s Spieler erfolgreich zum Respawnen gebracht.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Das gespeicherte Inventar '%s' wurde erfolgreich gelöscht.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Der Inventarname '%s' ist ungültig.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Dein Inventar wurde durch die Voreinstellung '%s' ersetzt.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Du kannst es mit dem Befehl '/loadinventory %s' laden.",
   "collective.saveandloadinventories.message.loadedowninventory": "'%s' erfolgreich in dein Inventar geladen.",
   "collective.saveandloadinventories.message.savedinventories": "Gespeicherte Inventare: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Das Inventar von '%1$s' wurde erfolgreich als '%2$s' gespeichert.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Beim Speichern des Inhalts deines Inventars als '%s' ist etwas schiefgelaufen.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Beim Erzeugen des Inhalts der Speicherdatei für dein Inventar ist etwas schiefgelaufen.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "'%1$s' erfolgreich in das Inventar von '%2$s' geladen.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Dein Inventar wurde erfolgreich als '%s' gespeichert.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Es konnte kein gespeichertes Inventar mit dem Namen '%s' gefunden werden.",
   "collective.saveandloadinventories.message.unablefindonline": "Es konnte kein Online-Spieler mit dem Namen '%s' gefunden werden.",
   "collective.saveandloadinventories.message.unableloadcontent": "Der Inhalt des Inventars mit dem Namen '%s' konnte nicht geladen werden.",
 

@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "플레이어 %s명을 성공적으로 리스폰시켰습니다.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "저장된 보관함 '%s'을(를) 성공적으로 삭제했습니다.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "보관함 이름 '%s'이(가) 유효하지 않습니다.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "보관함이 '%s' 사전 설정으로 교체되었습니다.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "'/loadinventory %s' 명령어로 불러올 수 있습니다.",
   "collective.saveandloadinventories.message.loadedowninventory": "'%s'을(를) 보관함으로 성공적으로 불러왔습니다.",
   "collective.saveandloadinventories.message.savedinventories": "저장된 보관함: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "'%1$s'님의 보관함을 '%2$s'(으)로 성공적으로 저장했습니다.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "보관함 내용을 '%s'(으)로 저장하는 중 문제가 발생했습니다.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "보관함의 저장 파일 내용을 생성하는 중 문제가 발생했습니다.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "'%1$s'을(를) '%2$s'님의 보관함으로 성공적으로 불러왔습니다.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "보관함을 '%s'(으)로 성공적으로 저장했습니다.",
+  "collective.saveandloadinventories.message.unablefindinventory": "'%s' 이름의 저장된 보관함을 찾을 수 없습니다.",
   "collective.saveandloadinventories.message.unablefindonline": "'%s' 이름의 접속 중인 플레이어를 찾을 수 없습니다.",
   "collective.saveandloadinventories.message.unableloadcontent": "'%s' 이름의 보관함 내용을 불러올 수 없습니다.",
 

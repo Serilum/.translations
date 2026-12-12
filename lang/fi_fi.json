@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "%s pelaaja(a) saatiin onnistuneesti uudelleensyntymään.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Poistettiin onnistuneesti tallennettu tavaraluettelo '%s'.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Tavaraluettelon nimi '%s' on virheellinen.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Tavarasi korvattiin esiasetuksella nimeltä '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Voit ladata sen komennolla '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Ladattiin onnistuneesti '%s' tavaroihisi.",
   "collective.saveandloadinventories.message.savedinventories": "Tallennetut tavaraluettelot: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Tallennettiin onnistuneesti pelaajan '%1$s' tavarat nimellä '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Jokin meni vikaan tallennettaessa tavaroidesi sisältöä nimellä '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Jokin meni vikaan luotaessa tavaroidesi tallennustiedoston sisältöä.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Ladattiin onnistuneesti '%1$s' pelaajan '%2$s' tavaroihin.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Tallennettiin onnistuneesti tavarasi nimellä '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Tallennettua tavaraluetteloa nimeltä '%s' ei löytynyt.",
   "collective.saveandloadinventories.message.unablefindonline": "Verkossa olevaa pelaajaa nimeltä '%s' ei löytynyt.",
   "collective.saveandloadinventories.message.unableloadcontent": "Tavaraluettelon nimeltä '%s' sisältöä ei voi ladata.",
 

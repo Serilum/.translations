@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "%s ойыншы сәтті тірілтілді.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "'%s' атты сақталған инвентарь сәтті жойылды.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "'%s' инвентарь атауы жарамсыз.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Инвентарыңыз '%s' атты пресетпен ауыстырылды.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Оны '/loadinventory %s' пәрменімен жүктей аласыз.",
   "collective.saveandloadinventories.message.loadedowninventory": "'%s' инвентарыңызға сәтті жүктелді.",
   "collective.saveandloadinventories.message.savedinventories": "Сақталған инвентарьлар: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "'%1$s' ойыншысының инвентары '%2$s' деп сәтті сақталды.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Инвентарыңыздың құрамын '%s' деп сақтау кезінде бірдеңе дұрыс болмады.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Инвентарыңызға сақтау файлының мазмұнын жасау кезінде бірдеңе дұрыс болмады.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "'%1$s' '%2$s' ойыншысының инвентарына сәтті жүктелді.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Инвентарыңыз '%s' деп сәтті сақталды.",
+  "collective.saveandloadinventories.message.unablefindinventory": "'%s' атты сақталған инвентарь табылмады.",
   "collective.saveandloadinventories.message.unablefindonline": "'%s' атты желідегі ойыншы табылмады.",
   "collective.saveandloadinventories.message.unableloadcontent": "'%s' атты инвентарьдың құрамын жүктеу мүмкін емес.",
 

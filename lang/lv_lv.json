@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Veiksmīgi panākts, ka %s spēlētāji atdzimst.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Saglabātais inventārs '%s' veiksmīgi izdzēsts.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Inventāra nosaukums '%s' ir nederīgs.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Tavs inventārs ir aizvietots ar sagatavi ar nosaukumu '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Tu vari to ielādēt ar komandu '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Veiksmīgi ielādēts '%s' tavā inventārā.",
   "collective.saveandloadinventories.message.savedinventories": "Saglabātie inventāri: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Spēlētāja '%1$s' inventārs veiksmīgi saglabāts kā '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Saglabājot tava inventāra saturu kā '%s', kaut kas nogāja greizi.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Veidojot tava inventāra saglabāšanas faila saturu, kaut kas nogāja greizi.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Veiksmīgi ielādēts '%1$s' spēlētāja '%2$s' inventārā.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Tavs inventārs veiksmīgi saglabāts kā '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Nevar atrast saglabātu inventāru ar nosaukumu '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Nevar atrast tiešsaistes spēlētāju ar nosaukumu '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Nevar ielādēt inventāra ar nosaukumu '%s' saturu.",
 

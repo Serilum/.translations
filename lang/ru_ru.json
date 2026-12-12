@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Успешно возрождено игроков: %s.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Сохранённый инвентарь «%s» успешно удалён.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Имя инвентаря «%s» недопустимо.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Ваш инвентарь заменён пресетом с именем «%s».",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Вы можете загрузить его командой «/loadinventory %s».",
   "collective.saveandloadinventories.message.loadedowninventory": "Инвентарь «%s» успешно загружен.",
   "collective.saveandloadinventories.message.savedinventories": "Сохранённые инвентари: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Инвентарь игрока «%1$s» успешно сохранён как «%2$s».",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Что-то пошло не так при сохранении содержимого вашего инвентаря как «%s».",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Что-то пошло не так при создании содержимого файла сохранения вашего инвентаря.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Инвентарь «%1$s» успешно загружен в инвентарь игрока «%2$s».",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Ваш инвентарь успешно сохранён как «%s».",
+  "collective.saveandloadinventories.message.unablefindinventory": "Не удалось найти сохранённый инвентарь с именем «%s».",
   "collective.saveandloadinventories.message.unablefindonline": "Не удалось найти игрока в сети с именем «%s».",
   "collective.saveandloadinventories.message.unableloadcontent": "Не удалось загрузить содержимое инвентаря с именем «%s».",
 

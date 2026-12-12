@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "%s 人のプレイヤーをリスポーンさせました。",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "保存されたインベントリ '%s' を正常に削除しました。",
   "collective.saveandloadinventories.message.inventorynameinvalid": "インベントリ名 '%s' は無効です。",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "インベントリが '%s' という名前のプリセットに置き換えられました。",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "'/loadinventory %s' コマンドで読み込めます。",
   "collective.saveandloadinventories.message.loadedowninventory": "'%s' をインベントリに正常に読み込みました。",
   "collective.saveandloadinventories.message.savedinventories": "保存されたインベントリ: %s。",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "'%1$s' のインベントリを '%2$s' として正常に保存しました。",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "インベントリの中身を '%s' として保存する際に問題が発生しました。",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "インベントリの保存ファイルの内容を生成する際に問題が発生しました。",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "'%1$s' を '%2$s' のインベントリに正常に読み込みました。",
   "collective.saveandloadinventories.message.successfullysavedinventory": "インベントリを '%s' として正常に保存しました。",
+  "collective.saveandloadinventories.message.unablefindinventory": "名前が '%s' の保存されたインベントリが見つかりません。",
   "collective.saveandloadinventories.message.unablefindonline": "名前が '%s' のオンラインプレイヤーが見つかりません。",
   "collective.saveandloadinventories.message.unableloadcontent": "名前が '%s' のインベントリの中身を読み込めません。",
 

@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Успішно відроджено гравців: %s.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Збережений інвентар '%s' успішно видалено.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Назва інвентарю '%s' недійсна.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Ваш інвентар замінено набором з назвою '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Ви можете завантажити його командою '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Успішно завантажено '%s' до вашого інвентарю.",
   "collective.saveandloadinventories.message.savedinventories": "Збережені інвентарі: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Інвентар гравця '%1$s' успішно збережено як '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Щось пішло не так під час збереження вмісту вашого інвентарю як '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Щось пішло не так під час генерування вмісту файлу збереження для вашого інвентарю.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Успішно завантажено '%1$s' до інвентарю гравця '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Ваш інвентар успішно збережено як '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Не вдалося знайти збережений інвентар з назвою '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Не вдалося знайти онлайн-гравця з іменем '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Не вдалося завантажити вміст інвентарю з назвою '%s'.",
 

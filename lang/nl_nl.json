@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "%s speler(s) succesvol laten respawnen.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "De opgeslagen inventaris '%s' succesvol verwijderd.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "De inventarisnaam '%s' is ongeldig.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Je inventaris is vervangen door de preset met de naam '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Je kunt het laden met het commando '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "'%s' succesvol in je inventaris geladen.",
   "collective.saveandloadinventories.message.savedinventories": "Opgeslagen inventarissen: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "De inventaris van '%1$s' succesvol opgeslagen als '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Er ging iets mis bij het opslaan van de inhoud van je inventaris als '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Er ging iets mis bij het genereren van de opslaginhoud voor je inventaris.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "'%1$s' succesvol in de inventaris van '%2$s' geladen.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Je inventaris succesvol opgeslagen als '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Kan geen opgeslagen inventaris met de naam '%s' vinden.",
   "collective.saveandloadinventories.message.unablefindonline": "Kan geen online speler met de naam '%s' vinden.",
   "collective.saveandloadinventories.message.unableloadcontent": "Kan de inhoud van de inventaris met de naam '%s' niet laden.",
 

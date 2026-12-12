@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "تمت إعادة إحياء %s لاعب بنجاح.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "تم حذف الجرد المحفوظ '%s' بنجاح.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "اسم الجرد '%s' غير صالح.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "تم استبدال جردك بالنمط المحفوظ المسمى '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "يمكنك تحميله بالأمر '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "تم تحميل '%s' إلى جردك بنجاح.",
   "collective.saveandloadinventories.message.savedinventories": "الأجراد المحفوظة: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "تم حفظ جرد اللاعب '%1$s' باسم '%2$s' بنجاح.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "حدث خطأ ما أثناء حفظ محتوى جردك باسم '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "حدث خطأ ما أثناء توليد محتوى ملف حفظ جردك.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "تم تحميل '%1$s' إلى جرد '%2$s' بنجاح.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "تم حفظ جردك باسم '%s' بنجاح.",
+  "collective.saveandloadinventories.message.unablefindinventory": "تعذّر العثور على جرد محفوظ بالاسم '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "تعذّر العثور على لاعب متصل بالاسم '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "تعذّر تحميل محتوى الجرد المسمى '%s'.",
 

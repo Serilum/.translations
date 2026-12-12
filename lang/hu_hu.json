@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Sikeresen újraélesztve %s játékos.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "A(z) „%s” nevű mentett felszerelés sikeresen törölve.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "A(z) „%s” felszerelésnév érvénytelen.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "A felszerelésed le lett cserélve a(z) „%s” nevű előbeállításra.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Betöltheted a „/loadinventory %s” paranccsal.",
   "collective.saveandloadinventories.message.loadedowninventory": "A(z) „%s” sikeresen betöltve a felszerelésedbe.",
   "collective.saveandloadinventories.message.savedinventories": "Mentett felszerelések: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "„%1$s” felszerelése sikeresen elmentve „%2$s” néven.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Hiba történt a felszerelésed tartalmának „%s” néven való mentése közben.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Hiba történt a felszerelésed mentésfájljának létrehozása közben.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "A(z) „%1$s” sikeresen betöltve „%2$s” felszerelésébe.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "A felszerelésed sikeresen elmentve „%s” néven.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Nem található „%s” nevű mentett felszerelés.",
   "collective.saveandloadinventories.message.unablefindonline": "Nem található „%s” nevű online játékos.",
   "collective.saveandloadinventories.message.unableloadcontent": "A(z) „%s” nevű felszerelés tartalma nem tölthető be.",
 

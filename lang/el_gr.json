@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Έγινε με επιτυχία αναγέννηση %s παίκτη/ών.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Διαγράφηκαν με επιτυχία τα αποθηκευμένα αποθέματα '%s'.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Το όνομα αποθεμάτων '%s' δεν είναι έγκυρο.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Τα αποθέματά σου αντικαταστάθηκαν με την προεπιλογή με όνομα '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Μπορείς να τα φορτώσεις με την εντολή '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Φορτώθηκε με επιτυχία το '%s' στα αποθέματά σου.",
   "collective.saveandloadinventories.message.savedinventories": "Αποθηκευμένα αποθέματα: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Αποθηκεύτηκαν με επιτυχία τα αποθέματα του '%1$s' ως '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Κάτι πήγε στραβά κατά την αποθήκευση του περιεχομένου των αποθεμάτων σου ως '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Κάτι πήγε στραβά κατά τη δημιουργία του περιεχομένου του αρχείου αποθήκευσης για τα αποθέματά σου.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Φορτώθηκε με επιτυχία το '%1$s' στα αποθέματα του '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Αποθηκεύτηκαν με επιτυχία τα αποθέματά σου ως '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Αδύνατη η εύρεση αποθηκευμένων αποθεμάτων με το όνομα '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Αδύνατη η εύρεση συνδεδεμένου παίκτη με το όνομα '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Αδύνατη η φόρτωση του περιεχομένου των αποθεμάτων με το όνομα '%s'.",
 

@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Tókst að láta %s spilara endurlífgast.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Tókst að eyða vistaða bakpokanum '%s'.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Bakpokaheitið '%s' er ógilt.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Bakpokanum þínum hefur verið skipt út fyrir forstillinguna sem heitir '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Þú getur hlaðið honum með skipuninni '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Tókst að hlaða '%s' í bakpokann þinn.",
   "collective.saveandloadinventories.message.savedinventories": "Vistaðir bakpokar: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Tókst að vista bakpoka spilarans '%1$s' sem '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Eitthvað fór úrskeiðis við vistun innihalds bakpokans þíns sem '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Eitthvað fór úrskeiðis við gerð vistunarskráarinnihalds fyrir bakpokann þinn.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Tókst að hlaða '%1$s' í bakpoka '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Tókst að vista bakpokann þinn sem '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Fann ekki vistaðan bakpoka með heitinu '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Fann ekki spilara á netinu með heitinu '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Get ekki hlaðið innihaldi bakpokans með heitinu '%s'.",
 

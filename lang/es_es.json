@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Se ha hecho reaparecer a %s jugador(es) correctamente.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Se ha eliminado correctamente el inventario guardado '%s'.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "El nombre de inventario '%s' no es válido.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Tu inventario ha sido reemplazado con el preajuste llamado '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Puedes cargarlo con el comando '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Se ha cargado correctamente '%s' en tu inventario.",
   "collective.saveandloadinventories.message.savedinventories": "Inventarios guardados: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Se ha guardado correctamente el inventario de '%1$s' como '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Algo salió mal al guardar el contenido de tu inventario como '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Algo salió mal al generar el contenido del archivo de guardado de tu inventario.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Se ha cargado correctamente '%1$s' en el inventario de '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Tu inventario se ha guardado correctamente como '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "No se ha encontrado ningún inventario guardado con el nombre '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "No se ha encontrado ningún jugador en línea con el nombre '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "No se puede cargar el contenido del inventario con el nombre '%s'.",
 

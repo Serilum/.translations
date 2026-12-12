@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "%s jogador(es) foram feitos reaparecer com sucesso.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "O inventário gravado '%s' foi eliminado com sucesso.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "O nome de inventário '%s' é inválido.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "O teu inventário foi substituído pela predefinição com o nome '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Podes carregá-lo com o comando '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "'%s' carregado para o teu inventário com sucesso.",
   "collective.saveandloadinventories.message.savedinventories": "Inventários gravados: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "O inventário de '%1$s' foi gravado com sucesso como '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Algo correu mal ao gravar o conteúdo do teu inventário como '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Algo correu mal ao gerar o conteúdo do ficheiro de gravação do teu inventário.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "'%1$s' carregado com sucesso para o inventário de '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "O teu inventário foi gravado com sucesso como '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Não foi possível encontrar um inventário gravado com o nome '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Não foi possível encontrar um jogador online com o nome '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Não foi possível carregar o conteúdo do inventário com o nome '%s'.",
 

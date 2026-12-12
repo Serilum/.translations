@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "S'ha fet reaparèixer %s jugador(s) correctament.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "S'ha eliminat l'inventari desat «%s» correctament.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "El nom d'inventari «%s» no és vàlid.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "El teu inventari s'ha substituït pel predefinit amb nom «%s».",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "El pots carregar amb l'ordre «/loadinventory %s».",
   "collective.saveandloadinventories.message.loadedowninventory": "S'ha carregat «%s» correctament al teu inventari.",
   "collective.saveandloadinventories.message.savedinventories": "Inventaris desats: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "S'ha desat l'inventari de «%1$s» correctament com a «%2$s».",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Hi ha hagut un problema en desar el contingut del teu inventari com a «%s».",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Hi ha hagut un problema en generar el contingut del fitxer de desament del teu inventari.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "S'ha carregat «%1$s» correctament a l'inventari de «%2$s».",
   "collective.saveandloadinventories.message.successfullysavedinventory": "S'ha desat el teu inventari correctament com a «%s».",
+  "collective.saveandloadinventories.message.unablefindinventory": "No s'ha pogut trobar cap inventari desat amb el nom «%s».",
   "collective.saveandloadinventories.message.unablefindonline": "No s'ha pogut trobar cap jugador connectat amb el nom «%s».",
   "collective.saveandloadinventories.message.unableloadcontent": "No s'ha pogut carregar el contingut de l'inventari amb el nom «%s».",
 

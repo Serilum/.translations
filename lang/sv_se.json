@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Fick %s spelare att återuppstå.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Raderade det sparade förrådet '%s'.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Förrådsnamnet '%s' är ogiltigt.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Ditt förråd har ersatts med förinställningen '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Du kan läsa in det med kommandot '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Läste in '%s' till ditt förråd.",
   "collective.saveandloadinventories.message.savedinventories": "Sparade förråd: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Sparade %1$s:s förråd som '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Något gick fel när ditt förråds innehåll skulle sparas som '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Något gick fel när sparfilens innehåll för ditt förråd skulle genereras.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Läste in '%1$s' till %2$s:s förråd.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Sparade ditt förråd som '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Det gick inte att hitta ett sparat förråd med namnet '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Det gick inte att hitta en spelare online med namnet '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Det gick inte att läsa in innehållet i förrådet med namnet '%s'.",
 

@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Berhasil membuat %s pemain bangkit kembali.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Berhasil menghapus persediaan tersimpan '%s'.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Nama inventaris '%s' tidak valid.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Inventarismu telah diganti dengan prasetel bernama '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Kamu bisa memuatnya dengan perintah '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Berhasil memuat '%s' ke inventarismu.",
   "collective.saveandloadinventories.message.savedinventories": "Inventaris tersimpan: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Berhasil menyimpan persediaan pemain '%1$s' sebagai '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Terjadi kesalahan saat menyimpan isi inventarismu sebagai '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Terjadi kesalahan saat membuat isi berkas simpanan untuk inventarismu.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Berhasil memuat '%1$s' ke inventaris '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Berhasil menyimpan inventarismu sebagai '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Tidak dapat menemukan persediaan tersimpan dengan nama '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Tidak dapat menemukan pemain daring dengan nama '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Tidak dapat memuat isi inventaris dengan nama '%s'.",
 

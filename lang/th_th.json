@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "ทำให้ผู้เล่น %s คนเกิดใหม่เรียบร้อยแล้ว",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "ลบช่องเก็บของที่บันทึกไว้ '%s' เรียบร้อยแล้ว",
   "collective.saveandloadinventories.message.inventorynameinvalid": "ชื่อช่องเก็บของ '%s' ไม่ถูกต้อง",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "ช่องเก็บของของคุณถูกแทนที่ด้วยพรีเซ็ตชื่อ '%s' แล้ว",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "คุณสามารถโหลดมันได้ด้วยคำสั่ง '/loadinventory %s'",
   "collective.saveandloadinventories.message.loadedowninventory": "โหลด '%s' เข้าช่องเก็บของของคุณเรียบร้อยแล้ว",
   "collective.saveandloadinventories.message.savedinventories": "ช่องเก็บของที่บันทึกไว้: %s",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "บันทึกช่องเก็บของของ '%1$s' เป็น '%2$s' เรียบร้อยแล้ว",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "มีบางอย่างผิดพลาดขณะบันทึกเนื้อหาช่องเก็บของของคุณเป็น '%s'",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "มีบางอย่างผิดพลาดขณะสร้างเนื้อหาไฟล์บันทึกสำหรับช่องเก็บของของคุณ",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "โหลด '%1$s' เข้าช่องเก็บของของ '%2$s' เรียบร้อยแล้ว",
   "collective.saveandloadinventories.message.successfullysavedinventory": "บันทึกช่องเก็บของของคุณเป็น '%s' เรียบร้อยแล้ว",
+  "collective.saveandloadinventories.message.unablefindinventory": "ไม่พบช่องเก็บของที่บันทึกไว้ซึ่งมีชื่อ '%s'",
   "collective.saveandloadinventories.message.unablefindonline": "ไม่พบผู้เล่นที่ออนไลน์อยู่ซึ่งมีชื่อ '%s'",
   "collective.saveandloadinventories.message.unableloadcontent": "ไม่สามารถโหลดเนื้อหาของช่องเก็บของที่มีชื่อ '%s' ได้",
 

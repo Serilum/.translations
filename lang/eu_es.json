@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "%s jokalari ondo birsortu d(ir)a.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "'%s' izeneko gordetako inbentarioa ondo ezabatu da.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "'%s' inbentario-izena baliogabea da.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Zure inbentarioa '%s' izeneko aurrezarpenarekin ordeztu da.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "'/loadinventory %s' komandoarekin karga dezakezu.",
   "collective.saveandloadinventories.message.loadedowninventory": "'%s' ondo kargatu da zure inbentariora.",
   "collective.saveandloadinventories.message.savedinventories": "Gordetako inbentarioak: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "'%1$s'(r)en inbentarioa '%2$s' gisa ondo gorde da.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Zerbait gaizki joan da zure inbentarioaren edukia '%s' gisa gordetzean.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Zerbait gaizki joan da zure inbentarioaren gordetze-fitxategiaren edukia sortzean.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "'%1$s' ondo kargatu da '%2$s'(r)en inbentariora.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Zure inbentarioa '%s' gisa ondo gorde da.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Ezin da '%s' izeneko gordetako inbentariorik aurkitu.",
   "collective.saveandloadinventories.message.unablefindonline": "Ezin da '%s' izeneko lineako jokalaririk aurkitu.",
   "collective.saveandloadinventories.message.unableloadcontent": "Ezin da '%s' izeneko inbentarioaren edukia kargatu.",
 

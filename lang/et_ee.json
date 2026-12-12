@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "%s mängija(t) pandi edukalt taassündima.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Salvestatud seljakott „%s“ edukalt kustutatud.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Seljakoti nimi „%s“ on sobimatu.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Sinu seljakott asendati eelseadega nimega „%s“.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Saad selle laadida käsuga „/loadinventory %s“.",
   "collective.saveandloadinventories.message.loadedowninventory": "„%s“ edukalt sinu seljakotti laetud.",
   "collective.saveandloadinventories.message.savedinventories": "Salvestatud seljakotid: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Mängija „%1$s“ seljakott edukalt salvestatud nimega „%2$s“.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Sinu seljakoti sisu salvestamisel nimega „%s“ läks midagi valesti.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Sinu seljakoti salvestusfaili sisu loomisel läks midagi valesti.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "„%1$s“ edukalt mängija „%2$s“ seljakotti laetud.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Sinu seljakott edukalt salvestatud nimega „%s“.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Salvestatud seljakotti nimega „%s“ ei leitud.",
   "collective.saveandloadinventories.message.unablefindonline": "Võrgus olevat mängijat nimega „%s“ ei leitud.",
   "collective.saveandloadinventories.message.unableloadcontent": "Seljakoti sisu nimega „%s“ ei õnnestunud laadida.",
 

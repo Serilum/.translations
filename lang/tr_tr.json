@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "%s oyuncunun yeniden doğması başarıyla sağlandı.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "'%s' adlı kayıtlı envanter başarıyla silindi.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "'%s' envanter adı geçersiz.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Envanterin '%s' adlı ön ayarla değiştirildi.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Onu '/loadinventory %s' komutuyla yükleyebilirsin.",
   "collective.saveandloadinventories.message.loadedowninventory": "'%s' envanterine başarıyla yüklendi.",
   "collective.saveandloadinventories.message.savedinventories": "Kayıtlı envanterler: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "'%1$s' oyuncusunun envanteri '%2$s' olarak başarıyla kaydedildi.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Envanterinin içeriği '%s' olarak kaydedilirken bir şeyler ters gitti.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Envanterin için kayıt dosyası içeriği oluşturulurken bir şeyler ters gitti.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "'%1$s', '%2$s' oyuncusunun envanterine başarıyla yüklendi.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Envanterin '%s' olarak başarıyla kaydedildi.",
+  "collective.saveandloadinventories.message.unablefindinventory": "'%s' adında kayıtlı bir envanter bulunamadı.",
   "collective.saveandloadinventories.message.unablefindonline": "'%s' adında çevrimiçi bir oyuncu bulunamadı.",
   "collective.saveandloadinventories.message.unableloadcontent": "'%s' adlı envanterin içeriği yüklenemedi.",
 

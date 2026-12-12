@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Successfully made %s player(s) respawn.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Successfully deleted the saved inventory '%s'.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "The inventory name '%s' is invalid.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Your inventory has been replaced with the preset named '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "You can load it with the command '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Successfully loaded '%s' to your inventory.",
   "collective.saveandloadinventories.message.savedinventories": "Saved inventories: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Successfully saved the inventory of '%1$s' as '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Something went wrong while saving the content of your inventory as '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Something went wrong while generating the save file content for your inventory.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Successfully loaded '%1$s' to the inventory of '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Successfully saved your inventory as '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Unable to find a saved inventory with the name '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Unable to find an online player with the name '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Unable to load the content of the inventory with the name '%s'.",
 

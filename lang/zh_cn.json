@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "成功让 %s 名玩家重生。",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "成功删除了已保存的物品栏“%s”。",
   "collective.saveandloadinventories.message.inventorynameinvalid": "物品栏名称“%s”无效。",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "你的物品栏已被替换为名为“%s”的预设。",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "你可以使用命令“/loadinventory %s”加载它。",
   "collective.saveandloadinventories.message.loadedowninventory": "成功将“%s”加载到了你的物品栏。",
   "collective.saveandloadinventories.message.savedinventories": "已保存的物品栏：%s。",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "成功将“%1$s”的物品栏保存为“%2$s”。",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "将你的物品栏内容保存为“%s”时出错。",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "为你的物品栏生成保存文件内容时出错。",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "成功将“%1$s”加载到了“%2$s”的物品栏。",
   "collective.saveandloadinventories.message.successfullysavedinventory": "成功将你的物品栏保存为“%s”。",
+  "collective.saveandloadinventories.message.unablefindinventory": "找不到名为“%s”的已保存物品栏。",
   "collective.saveandloadinventories.message.unablefindonline": "找不到名为“%s”的在线玩家。",
   "collective.saveandloadinventories.message.unableloadcontent": "无法加载名为“%s”的物品栏内容。",
 

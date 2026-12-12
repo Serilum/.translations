@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Успешно бяха възродени %s играч(и).",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Успешно изтрит запазеният инвентар '%s'.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Името на инвентара '%s' е невалидно.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Инвентарът ти беше заменен с шаблона с име '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Можеш да го заредиш с командата '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Успешно зареден '%s' в инвентара ти.",
   "collective.saveandloadinventories.message.savedinventories": "Запазени инвентари: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Успешно запазен инвентарът на '%1$s' като '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Нещо се обърка при запазването на съдържанието на инвентара ти като '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Нещо се обърка при генерирането на съдържанието на файла за запазване на инвентара ти.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Успешно зареден '%1$s' в инвентара на '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Успешно запазен инвентара ти като '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Не може да се намери запазен инвентар с името '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Не може да се намери онлайн играч с името '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Не може да се зареди съдържанието на инвентара с името '%s'.",
 

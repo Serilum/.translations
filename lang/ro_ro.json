@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "S-a făcut cu succes ca %s jucător(i) să reînvie.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Inventarul salvat „%s” a fost șters cu succes.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Numele inventarului „%s” este nevalid.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Inventarul tău a fost înlocuit cu presetarea numită „%s”.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Îl poți încărca cu comanda „/loadinventory %s”.",
   "collective.saveandloadinventories.message.loadedowninventory": "S-a încărcat cu succes „%s” în inventarul tău.",
   "collective.saveandloadinventories.message.savedinventories": "Inventare salvate: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Inventarul lui „%1$s” a fost salvat cu succes ca „%2$s”.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Ceva nu a mers bine la salvarea conținutului inventarului tău ca „%s”.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Ceva nu a mers bine la generarea conținutului fișierului de salvare pentru inventarul tău.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "S-a încărcat cu succes „%1$s” în inventarul lui „%2$s”.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Inventarul tău a fost salvat cu succes ca „%s”.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Nu s-a putut găsi un inventar salvat cu numele „%s”.",
   "collective.saveandloadinventories.message.unablefindonline": "Nu s-a putut găsi un jucător online cu numele „%s”.",
   "collective.saveandloadinventories.message.unableloadcontent": "Nu s-a putut încărca conținutul inventarului cu numele „%s”.",
 

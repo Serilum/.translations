@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "%s speler(s) suksesvol laat herverskyn.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Die gestoorde voorraad '%s' suksesvol uitgevee.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Die voorraadnaam '%s' is ongeldig.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Jou voorraad is vervang met die voorinstelling genaamd '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Jy kan dit laai met die bevel '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "'%s' suksesvol in jou voorraad gelaai.",
   "collective.saveandloadinventories.message.savedinventories": "Gestoorde voorrade: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Die voorraad van '%1$s' suksesvol as '%2$s' gestoor.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Iets het verkeerd geloop terwyl die inhoud van jou voorraad as '%s' gestoor is.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Iets het verkeerd geloop terwyl die stoorlêer-inhoud vir jou voorraad gegenereer is.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "'%1$s' suksesvol in die voorraad van '%2$s' gelaai.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Jou voorraad suksesvol as '%s' gestoor.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Kon nie 'n gestoorde voorraad met die naam '%s' vind nie.",
   "collective.saveandloadinventories.message.unablefindonline": "Kon nie 'n aanlyn speler met die naam '%s' vind nie.",
   "collective.saveandloadinventories.message.unableloadcontent": "Kan nie die inhoud van die voorraad met die naam '%s' laai nie.",
 

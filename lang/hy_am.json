@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Հաջողությամբ վերածնվեց %s խաղացող.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "'%s' անունով պահպանված գույքը հաջողությամբ ջնջվեց.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "'%s' գույքի անունն անվավեր է.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Ձեր գույքը փոխարինվեց '%s' անունով նախադրվածքով.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Դուք կարող եք բեռնել այն '/loadinventory %s' հրամանով.",
   "collective.saveandloadinventories.message.loadedowninventory": "Հաջողությամբ բեռնվեց '%s'-ը ձեր գույք.",
   "collective.saveandloadinventories.message.savedinventories": "Պահպանված գույքեր. %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "'%1$s'-ի գույքը հաջողությամբ պահպանվեց '%2$s' անունով.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Ինչ-որ բան սխալ գնաց ձեր գույքի պարունակությունը '%s' անունով պահպանելիս.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Ինչ-որ բան սխալ գնաց ձեր գույքի պահպանման ֆայլի պարունակությունը ստեղծելիս.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Հաջողությամբ բեռնվեց '%1$s'-ը '%2$s'-ի գույք.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Ձեր գույքը հաջողությամբ պահպանվեց '%s' անունով.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Հնարավոր չէ գտնել '%s' անունով պահպանված գույք.",
   "collective.saveandloadinventories.message.unablefindonline": "Հնարավոր չէ գտնել '%s' անունով առցանց խաղացող.",
   "collective.saveandloadinventories.message.unableloadcontent": "Հնարավոր չէ բեռնել '%s' անունով գույքի պարունակությունը.",
 

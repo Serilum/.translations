@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Gwnaed i %s chwaraewr ailsbawnio yn llwyddiannus.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Dilëwyd y rhestr eiddo a gadwyd â'r enw '%s' yn llwyddiannus.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Mae enw'r rhestr eiddo '%s' yn annilys.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Disodlwyd eich rhestr eiddo â'r rhagosodiad o'r enw '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Gallwch ei lwytho â'r gorchymyn '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Llwythwyd '%s' yn llwyddiannus i'ch rhestr eiddo.",
   "collective.saveandloadinventories.message.savedinventories": "Rhestrau eiddo a gadwyd: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Cadwyd rhestr eiddo'r chwaraewr '%1$s' yn llwyddiannus fel '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Aeth rhywbeth o'i le wrth gadw cynnwys eich rhestr eiddo fel '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Aeth rhywbeth o'i le wrth gynhyrchu cynnwys ffeil gadw eich rhestr eiddo.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Llwythwyd '%1$s' yn llwyddiannus i restr eiddo '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Cadwyd eich rhestr eiddo yn llwyddiannus fel '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Methu canfod rhestr eiddo a gadwyd â'r enw '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Methu canfod chwaraewr ar-lein â'r enw '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Methu llwytho cynnwys y rhestr eiddo â'r enw '%s'.",
 

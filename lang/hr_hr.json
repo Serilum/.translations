@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Uspješno omogućeno preporađanje za %s igrača.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Uspješno izbrisan spremljeni inventar '%s'.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Ime inventara '%s' je nevažeće.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Tvoj inventar zamijenjen je predloškom pod nazivom '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Možeš ga učitati naredbom '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Uspješno učitano '%s' u tvoj inventar.",
   "collective.saveandloadinventories.message.savedinventories": "Spremljeni inventari: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Uspješno spremljen inventar igrača '%1$s' kao '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Nešto je pošlo po zlu pri spremanju sadržaja tvog inventara kao '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Nešto je pošlo po zlu pri generiranju sadržaja datoteke za spremanje tvog inventara.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Uspješno učitano '%1$s' u inventar igrača '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Uspješno spremljen tvoj inventar kao '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Nije moguće pronaći spremljeni inventar s imenom '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Nije moguće pronaći igrača na mreži s imenom '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Nije moguće učitati sadržaj inventara s imenom '%s'.",
 

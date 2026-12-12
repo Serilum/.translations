@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Đã khiến %s người chơi hồi sinh thành công.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Đã xoá thành công túi đồ đã lưu '%s'.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Tên túi đồ '%s' không hợp lệ.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Túi đồ của bạn đã được thay thế bằng cài đặt sẵn có tên '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Bạn có thể tải nó bằng lệnh '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Đã tải thành công '%s' vào túi đồ của bạn.",
   "collective.saveandloadinventories.message.savedinventories": "Túi đồ đã lưu: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Đã lưu thành công túi đồ của '%1$s' dưới tên '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Đã xảy ra lỗi khi lưu nội dung túi đồ của bạn dưới tên '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Đã xảy ra lỗi khi tạo nội dung tệp lưu cho túi đồ của bạn.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Đã tải thành công '%1$s' vào túi đồ của '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Đã lưu thành công túi đồ của bạn dưới tên '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Không thể tìm thấy túi đồ đã lưu nào có tên '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Không thể tìm thấy người chơi trực tuyến nào có tên '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Không thể tải nội dung của túi đồ có tên '%s'.",
 

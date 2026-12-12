@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Fatto/i rigenerare con successo %s giocatore/i.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Eliminato con successo l'inventario salvato '%s'.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Il nome dell'inventario '%s' non è valido.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Il tuo inventario è stato sostituito con il preset chiamato '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Puoi caricarlo con il comando '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Caricato con successo '%s' nel tuo inventario.",
   "collective.saveandloadinventories.message.savedinventories": "Inventari salvati: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Inventario di '%1$s' salvato con successo come '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Qualcosa è andato storto durante il salvataggio del contenuto del tuo inventario come '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Qualcosa è andato storto durante la generazione del contenuto del file di salvataggio per il tuo inventario.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Caricato con successo '%1$s' nell'inventario di '%2$s'.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Inventario salvato con successo come '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Impossibile trovare un inventario salvato con il nome '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Impossibile trovare un giocatore online con il nome '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Impossibile caricare il contenuto dell'inventario con il nome '%s'.",
 

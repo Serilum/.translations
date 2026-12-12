@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Fik %s spiller(e) til at genopstå.",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Slettede den gemte taske '%s'.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Taskenavnet '%s' er ugyldigt.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Din taske er blevet erstattet med forindstillingen ved navn '%s'.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Du kan indlæse den med kommandoen '/loadinventory %s'.",
   "collective.saveandloadinventories.message.loadedowninventory": "Indlæste '%s' til din taske.",
   "collective.saveandloadinventories.message.savedinventories": "Gemte tasker: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Gemte tasken til '%1$s' som '%2$s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Noget gik galt under gemningen af indholdet af din taske som '%s'.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Noget gik galt under genereringen af indholdet til gem-filen for din taske.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Indlæste '%1$s' til %2$s's taske.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Gemte din taske som '%s'.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Kunne ikke finde en gemt taske med navnet '%s'.",
   "collective.saveandloadinventories.message.unablefindonline": "Kunne ikke finde en online spiller med navnet '%s'.",
   "collective.saveandloadinventories.message.unableloadcontent": "Kunne ikke indlæse indholdet af tasken med navnet '%s'.",
 

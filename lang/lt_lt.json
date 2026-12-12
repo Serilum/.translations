@@ -491,15 +491,18 @@
   "collective.respawndelay.message.successfullymadeplayer": "Sėkmingai priversti prisikelti %s žaidėjas(-ai).",
 
   "_comment_modname_saveandloadinventories": "Save and Load Inventories",
+  "collective.saveandloadinventories.message.deletedinventory": "Sėkmingai ištrintas išsaugotas inventorius „%s“.",
   "collective.saveandloadinventories.message.inventorynameinvalid": "Inventoriaus pavadinimas „%s“ yra neteisingas.",
   "collective.saveandloadinventories.message.inventoryreplacedpreset": "Tavo inventorius pakeistas šablonu pavadinimu „%s“.",
   "collective.saveandloadinventories.message.loadcommandloadinventory": "Gali jį įkelti su komanda „/loadinventory %s“.",
   "collective.saveandloadinventories.message.loadedowninventory": "Sėkmingai įkeltas „%s“ į tavo inventorių.",
   "collective.saveandloadinventories.message.savedinventories": "Išsaugoti inventoriai: %s.",
+  "collective.saveandloadinventories.message.savedinventoryofplayer": "Sėkmingai išsaugotas žaidėjo „%1$s“ inventorius kaip „%2$s“.",
   "collective.saveandloadinventories.message.somethingwentwrongwhile": "Kažkas nutiko ne taip išsaugant tavo inventoriaus turinį kaip „%s“.",
   "collective.saveandloadinventories.message.somethingwentwrongwhilegenerating": "Kažkas nutiko ne taip generuojant tavo inventoriaus išsaugojimo failo turinį.",
   "collective.saveandloadinventories.message.successfullyloadedinventory": "Sėkmingai įkeltas „%1$s“ į žaidėjo „%2$s“ inventorių.",
   "collective.saveandloadinventories.message.successfullysavedinventory": "Sėkmingai išsaugotas tavo inventorius kaip „%s“.",
+  "collective.saveandloadinventories.message.unablefindinventory": "Nepavyko rasti išsaugoto inventoriaus pavadinimu „%s“.",
   "collective.saveandloadinventories.message.unablefindonline": "Nepavyko rasti prisijungusio žaidėjo pavadinimu „%s“.",
   "collective.saveandloadinventories.message.unableloadcontent": "Nepavyko įkelti inventoriaus turinio pavadinimu „%s“.",
 
