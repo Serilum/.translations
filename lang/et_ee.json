@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Nimetu ala",
   "collective.areas.message.areasignpositions": "Alasiltide asukohad sinu ümber:",
   "collective.areas.message.areasignsaround": "Sinu ümber pole ühtegi alasilti.",
+  "collective.areas.message.maplink": "[Kaart]",
+  "collective.areas.message.maplinkhover": "Lisa %s oma kaardile teepunktina.",
+  "collective.areas.message.mapnosign": "Seda alasilti ei saa enam leida.",
   "collective.areas.message.signlocation": "%1$sasukohas x=%2$s, y=%3$s, z=%4$s. (%5$s plokki)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

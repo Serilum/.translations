@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Nimetön alue",
   "collective.areas.message.areasignpositions": "Aluekylttien sijainnit ympärilläsi:",
   "collective.areas.message.areasignsaround": "Ympärilläsi ei ole aluekylttejä.",
+  "collective.areas.message.maplink": "[Kartta]",
+  "collective.areas.message.maplinkhover": "Lisää %s reittipisteeksi karttaasi.",
+  "collective.areas.message.mapnosign": "Tätä aluekylttiä ei enää löydy.",
   "collective.areas.message.signlocation": "%1$ssijainnissa x=%2$s, y=%3$s, z=%4$s. (%5$s kuutiota)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Ónefnt svæði",
   "collective.areas.message.areasignpositions": "Staðsetningar svæðisskilta í kringum þig:",
   "collective.areas.message.areasignsaround": "Það eru engin svæðisskilti í kringum þig.",
+  "collective.areas.message.maplink": "[Kort]",
+  "collective.areas.message.maplinkhover": "Bættu %s við kortið þitt sem leiðarpunkti.",
+  "collective.areas.message.mapnosign": "Þetta svæðisskilti finnst ekki lengur.",
   "collective.areas.message.signlocation": "%1$sá x=%2$s, y=%3$s, z=%4$s. (%5$s kubbar)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Névtelen terület",
   "collective.areas.message.areasignpositions": "Területjelző táblák a környékeden:",
   "collective.areas.message.areasignsaround": "Nincsenek területjelző táblák a környékeden.",
+  "collective.areas.message.maplink": "[Térkép]",
+  "collective.areas.message.maplinkhover": "%s hozzáadása irányjelzőként a térképedhez.",
+  "collective.areas.message.mapnosign": "Ez a területjelző tábla már nem található.",
   "collective.areas.message.signlocation": "%1$sitt: x=%2$s, y=%3$s, z=%4$s. (%5$s blokk)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

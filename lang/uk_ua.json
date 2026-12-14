@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Безіменна територія",
   "collective.areas.message.areasignpositions": "Розташування табличок територій навколо вас:",
   "collective.areas.message.areasignsaround": "Навколо вас немає табличок територій.",
+  "collective.areas.message.maplink": "[Мапа]",
+  "collective.areas.message.maplinkhover": "Додайте %s як маршрутну точку на свою мапу.",
+  "collective.areas.message.mapnosign": "Цю табличку території більше не вдається знайти.",
   "collective.areas.message.signlocation": "%1$sна x=%2$s, y=%3$s, z=%4$s. (%5$s блоків)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

@@ -90,8 +90,11 @@
 
   "_comment_modname_areas": "Areas",
   "collective.areas.gui.unnamedarea": "Zone sans nom",
-  "collective.areas.message.areasignpositions": "Positions des panneaux de zone autour de vous :",
-  "collective.areas.message.areasignsaround": "Il n'y a aucun panneau de zone autour de vous.",
+  "collective.areas.message.areasignpositions": "Positions des pancartes de zone autour de vous :",
+  "collective.areas.message.areasignsaround": "Il n'y a aucune pancarte de zone autour de vous.",
+  "collective.areas.message.maplink": "[Carte]",
+  "collective.areas.message.maplinkhover": "Ajoutez %s comme point de repère sur votre carte.",
+  "collective.areas.message.mapnosign": "Cette pancarte de zone est désormais introuvable.",
   "collective.areas.message.signlocation": "%1$sà x=%2$s, y=%3$s, z=%4$s. (%5$s blocs)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

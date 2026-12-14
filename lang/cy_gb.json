@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Ardal ddienw",
   "collective.areas.message.areasignpositions": "Safleoedd arwyddion ardal o'ch cwmpas:",
   "collective.areas.message.areasignsaround": "Nid oes arwyddion ardal o'ch cwmpas.",
+  "collective.areas.message.maplink": "[Map]",
+  "collective.areas.message.maplinkhover": "Ychwanegwch %s fel cyfeirbwynt at eich map.",
+  "collective.areas.message.mapnosign": "Ni ellir dod o hyd i'r arwydd ardal hwnnw mwyach.",
   "collective.areas.message.signlocation": "%1$syn x=%2$s, y=%3$s, z=%4$s. (%5$s bloc)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "이름 없는 구역",
   "collective.areas.message.areasignpositions": "주변의 구역 표지판 위치:",
   "collective.areas.message.areasignsaround": "주변에 구역 표지판이 없습니다.",
+  "collective.areas.message.maplink": "[지도]",
+  "collective.areas.message.maplinkhover": "%s을(를) 지도에 경로점으로 추가합니다.",
+  "collective.areas.message.mapnosign": "해당 구역 표지판을 더 이상 찾을 수 없습니다.",
   "collective.areas.message.signlocation": "%1$sx=%2$s, y=%3$s, z=%4$s 위치. (%5$s 블록)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

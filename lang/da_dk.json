@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Unavngivet område",
   "collective.areas.message.areasignpositions": "Områdeskiltspositioner omkring dig:",
   "collective.areas.message.areasignsaround": "Der er ingen områdeskilte omkring dig.",
+  "collective.areas.message.maplink": "[Kort]",
+  "collective.areas.message.maplinkhover": "Tilføj %s som rutepunkt på dit kort.",
+  "collective.areas.message.mapnosign": "Det områdeskilt kan ikke længere findes.",
   "collective.areas.message.signlocation": "%1$sved x=%2$s, y=%3$s, z=%4$s. (%5$s blokke)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

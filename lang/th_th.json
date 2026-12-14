@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "พื้นที่ไม่มีชื่อ",
   "collective.areas.message.areasignpositions": "ตำแหน่งป้ายพื้นที่รอบตัวคุณ:",
   "collective.areas.message.areasignsaround": "ไม่มีป้ายพื้นที่อยู่รอบตัวคุณ",
+  "collective.areas.message.maplink": "[แผนที่]",
+  "collective.areas.message.maplinkhover": "เพิ่ม %s เป็นเวย์พอยต์บนแผนที่ของคุณ",
+  "collective.areas.message.mapnosign": "ไม่พบป้ายพื้นที่นั้นแล้ว",
   "collective.areas.message.signlocation": "%1$sที่ x=%2$s, y=%3$s, z=%4$s (%5$s บล็อก)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Bezimeno područje",
   "collective.areas.message.areasignpositions": "Položaji znakova područja oko tebe:",
   "collective.areas.message.areasignsaround": "Oko tebe nema znakova područja.",
+  "collective.areas.message.maplink": "[Karta]",
+  "collective.areas.message.maplinkhover": "Dodaj %s kao putnu točku na svoju kartu.",
+  "collective.areas.message.mapnosign": "Taj znak područja više nije moguće pronaći.",
   "collective.areas.message.signlocation": "%1$sna x=%2$s, y=%3$s, z=%4$s. (%5$s blokova)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

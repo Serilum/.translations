@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "名前のないエリア",
   "collective.areas.message.areasignpositions": "周辺のエリア看板の位置:",
   "collective.areas.message.areasignsaround": "周辺にエリア看板はありません。",
+  "collective.areas.message.maplink": "[地図]",
+  "collective.areas.message.maplinkhover": "%sをウェイポイントとして地図に追加します。",
+  "collective.areas.message.mapnosign": "そのエリア看板はもう見つかりません。",
   "collective.areas.message.signlocation": "%1$s x=%2$s, y=%3$s, z=%4$s にあります。(%5$s ブロック)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

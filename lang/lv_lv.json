@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Nenosaukta teritorija",
   "collective.areas.message.areasignpositions": "Teritoriju zīmju pozīcijas tev apkārt:",
   "collective.areas.message.areasignsaround": "Tev apkārt nav nevienas teritorijas zīmes.",
+  "collective.areas.message.maplink": "[Karte]",
+  "collective.areas.message.maplinkhover": "Pievieno %s savai kartei kā ceļa punktu.",
+  "collective.areas.message.mapnosign": "Šo teritorijas zīmi vairs nevar atrast.",
   "collective.areas.message.signlocation": "%1$svietā x=%2$s, y=%3$s, z=%4$s. (%5$s bloki)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

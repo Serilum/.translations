@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Área sin nombre",
   "collective.areas.message.areasignpositions": "Posiciones de los letreros de área a tu alrededor:",
   "collective.areas.message.areasignsaround": "No hay letreros de área a tu alrededor.",
+  "collective.areas.message.maplink": "[Mapa]",
+  "collective.areas.message.maplinkhover": "Agrega %s como waypoint a tu mapa.",
+  "collective.areas.message.mapnosign": "Ya no se puede encontrar ese letrero de área.",
   "collective.areas.message.signlocation": "%1$sen x=%2$s, y=%3$s, z=%4$s. (%5$s bloques)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

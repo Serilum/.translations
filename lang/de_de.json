@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Unbenanntes Gebiet",
   "collective.areas.message.areasignpositions": "Positionen der Gebietsschilder in deiner Nähe:",
   "collective.areas.message.areasignsaround": "In deiner Nähe gibt es keine Gebietsschilder.",
+  "collective.areas.message.maplink": "[Karte]",
+  "collective.areas.message.maplinkhover": "Füge %s als Wegpunkt zu deiner Karte hinzu.",
+  "collective.areas.message.mapnosign": "Dieses Gebietsschild kann nicht mehr gefunden werden.",
   "collective.areas.message.signlocation": "%1$sbei x=%2$s, y=%3$s, z=%4$s. (%5$s Blöcke)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

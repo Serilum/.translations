@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Безназоўная вобласць",
   "collective.areas.message.areasignpositions": "Пазіцыі шыльдаў вобласцяў вакол вас:",
   "collective.areas.message.areasignsaround": "Вакол вас няма шыльдаў вобласцяў.",
+  "collective.areas.message.maplink": "[Карта]",
+  "collective.areas.message.maplinkhover": "Дадайце %s як арыенцір на сваю карту.",
+  "collective.areas.message.mapnosign": "Гэтую шыльду вобласці больш не ўдаецца знайсці.",
   "collective.areas.message.signlocation": "%1$sна x=%2$s, y=%3$s, z=%4$s. (%5$s блокаў)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

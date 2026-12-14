@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Zonă fără nume",
   "collective.areas.message.areasignpositions": "Pozițiile semnelor de zonă din jurul tău:",
   "collective.areas.message.areasignsaround": "Nu există semne de zonă în jurul tău.",
+  "collective.areas.message.maplink": "[Hartă]",
+  "collective.areas.message.maplinkhover": "Adaugă %s ca punct de trecere pe harta ta.",
+  "collective.areas.message.mapnosign": "Acel semn de zonă nu mai poate fi găsit.",
   "collective.areas.message.signlocation": "%1$sla x=%2$s, y=%3$s, z=%4$s. (%5$s blocuri)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

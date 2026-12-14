@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Khu vực chưa đặt tên",
   "collective.areas.message.areasignpositions": "Vị trí các biển khu vực quanh bạn:",
   "collective.areas.message.areasignsaround": "Không có biển khu vực nào quanh bạn.",
+  "collective.areas.message.maplink": "[Bản đồ]",
+  "collective.areas.message.maplinkhover": "Thêm %s làm điểm mốc vào bản đồ của bạn.",
+  "collective.areas.message.mapnosign": "Không còn tìm thấy biển khu vực đó nữa.",
   "collective.areas.message.signlocation": "%1$sở x=%2$s, y=%3$s, z=%4$s. (%5$s khối)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

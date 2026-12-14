@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Nepojmenovaná oblast",
   "collective.areas.message.areasignpositions": "Pozice cedulí oblastí kolem tebe:",
   "collective.areas.message.areasignsaround": "Kolem tebe nejsou žádné cedule oblastí.",
+  "collective.areas.message.maplink": "[Mapa]",
+  "collective.areas.message.maplinkhover": "Přidej %s jako značku polohy do své mapy.",
+  "collective.areas.message.mapnosign": "Tuto ceduli oblasti už nelze najít.",
   "collective.areas.message.signlocation": "%1$sna x=%2$s, y=%3$s, z=%4$s. (%5$s bloků)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

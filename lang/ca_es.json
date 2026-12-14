@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Àrea sense nom",
   "collective.areas.message.areasignpositions": "Posicions dels cartells d'àrea al teu voltant:",
   "collective.areas.message.areasignsaround": "No hi ha cap cartell d'àrea al teu voltant.",
+  "collective.areas.message.maplink": "[Mapa]",
+  "collective.areas.message.maplinkhover": "Afegeix %s com a punt de referència al teu mapa.",
+  "collective.areas.message.mapnosign": "Ja no es pot trobar aquest cartell d'àrea.",
   "collective.areas.message.signlocation": "%1$sa x=%2$s, y=%3$s, z=%4$s. (%5$s blocs)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

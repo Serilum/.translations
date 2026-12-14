@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "אזור ללא שם",
   "collective.areas.message.areasignpositions": "מיקומי שלטי האזור סביבך:",
   "collective.areas.message.areasignsaround": "אין שלטי אזור סביבך.",
+  "collective.areas.message.maplink": "[מפה]",
+  "collective.areas.message.maplinkhover": "הוסף את %s כנקודת ציון למפה שלך.",
+  "collective.areas.message.mapnosign": "לא ניתן עוד למצוא את שלט האזור הזה.",
   "collective.areas.message.signlocation": "%1$sבמיקום x=%2$s, y=%3$s, z=%4$s. (%5$s בלוקים)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

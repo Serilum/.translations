@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "未命名区域",
   "collective.areas.message.areasignpositions": "你周围的区域告示牌位置：",
   "collective.areas.message.areasignsaround": "你周围没有区域告示牌。",
+  "collective.areas.message.maplink": "[地图]",
+  "collective.areas.message.maplinkhover": "将%s作为路径点添加到你的地图中。",
+  "collective.areas.message.mapnosign": "已无法找到该区域告示牌。",
   "collective.areas.message.signlocation": "%1$s位于 x=%2$s, y=%3$s, z=%4$s。（%5$s 格方块）",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

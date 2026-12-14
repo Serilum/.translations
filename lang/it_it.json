@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Area senza nome",
   "collective.areas.message.areasignpositions": "Posizioni dei cartelli d'area attorno a te:",
   "collective.areas.message.areasignsaround": "Non ci sono cartelli d'area attorno a te.",
+  "collective.areas.message.maplink": "[Mappa]",
+  "collective.areas.message.maplinkhover": "Aggiungi %s come punto di riferimento alla tua mappa.",
+  "collective.areas.message.mapnosign": "Quel cartello d'area non si trova più.",
   "collective.areas.message.signlocation": "%1$sa x=%2$s, y=%3$s, z=%4$s. (%5$s blocchi)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

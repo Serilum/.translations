@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Ανώνυμη περιοχή",
   "collective.areas.message.areasignpositions": "Θέσεις πινακίδων περιοχής γύρω σου:",
   "collective.areas.message.areasignsaround": "Δεν υπάρχουν πινακίδες περιοχής γύρω σου.",
+  "collective.areas.message.maplink": "[Χάρτης]",
+  "collective.areas.message.maplinkhover": "Πρόσθεσε την περιοχή %s ως δείκτη στον χάρτη σου.",
+  "collective.areas.message.mapnosign": "Αυτή η πινακίδα περιοχής δεν μπορεί πλέον να βρεθεί.",
   "collective.areas.message.signlocation": "%1$sστο x=%2$s, y=%3$s, z=%4$s. (%5$s κύβοι)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

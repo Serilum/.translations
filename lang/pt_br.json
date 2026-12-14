@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Área sem nome",
   "collective.areas.message.areasignpositions": "Posições das placas de área ao seu redor:",
   "collective.areas.message.areasignsaround": "Não há placas de área ao seu redor.",
+  "collective.areas.message.maplink": "[Mapa]",
+  "collective.areas.message.maplinkhover": "Adicione %s como ponto no seu mapa.",
+  "collective.areas.message.mapnosign": "Essa placa de área não pode mais ser encontrada.",
   "collective.areas.message.signlocation": "%1$sem x=%2$s, y=%3$s, z=%4$s. (%5$s blocos)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

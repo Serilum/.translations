@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "منطقة بلا اسم",
   "collective.areas.message.areasignpositions": "مواقع لافتات المناطق من حولك:",
   "collective.areas.message.areasignsaround": "لا توجد لافتات مناطق من حولك.",
+  "collective.areas.message.maplink": "[خريطة]",
+  "collective.areas.message.maplinkhover": "أضف %s كنقطة طريق إلى خريطتك.",
+  "collective.areas.message.mapnosign": "لم يعد بالإمكان العثور على لافتة المنطقة هذه.",
   "collective.areas.message.signlocation": "%1$sعند x=%2$s، y=%3$s، z=%4$s. (%5$s كتلة)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

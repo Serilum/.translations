@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Безымянная зона",
   "collective.areas.message.areasignpositions": "Расположение табличек зон вокруг вас:",
   "collective.areas.message.areasignsaround": "Вокруг вас нет табличек зон.",
+  "collective.areas.message.maplink": "[Карта]",
+  "collective.areas.message.maplinkhover": "Добавьте %s как маркер на свою карту.",
+  "collective.areas.message.mapnosign": "Эту табличку зоны больше не удаётся найти.",
   "collective.areas.message.signlocation": "%1$sна x=%2$s, y=%3$s, z=%4$s. (%5$s блоков)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

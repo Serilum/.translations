@@ -90,8 +90,11 @@
 
   "_comment_modname_areas": "Areas",
   "collective.areas.gui.unnamedarea": "Área sem nome",
-  "collective.areas.message.areasignpositions": "Posições das placas de área à tua volta:",
-  "collective.areas.message.areasignsaround": "Não há placas de área à tua volta.",
+  "collective.areas.message.areasignpositions": "Posições das tabuletas de área à tua volta:",
+  "collective.areas.message.areasignsaround": "Não há tabuletas de área à tua volta.",
+  "collective.areas.message.maplink": "[Mapa]",
+  "collective.areas.message.maplinkhover": "Adiciona %s como marcador ao teu mapa.",
+  "collective.areas.message.mapnosign": "Já não é possível encontrar essa tabuleta de área.",
   "collective.areas.message.signlocation": "%1$sem x=%2$s, y=%3$s, z=%4$s. (%5$s blocos)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

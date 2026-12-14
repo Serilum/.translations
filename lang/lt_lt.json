@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Bevardė teritorija",
   "collective.areas.message.areasignpositions": "Teritorijų ženklų pozicijos aplink tave:",
   "collective.areas.message.areasignsaround": "Aplink tave nėra jokių teritorijų ženklų.",
+  "collective.areas.message.maplink": "[Žemėlapis]",
+  "collective.areas.message.maplinkhover": "Pridėk %s kaip maršruto tašką prie savo žemėlapio.",
+  "collective.areas.message.mapnosign": "To teritorijos ženklo nebegalima rasti.",
   "collective.areas.message.signlocation": "%1$staške x=%2$s, y=%3$s, z=%4$s. (%5$s blokų)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

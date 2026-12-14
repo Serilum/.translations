@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Անանուն տարածք",
   "collective.areas.message.areasignpositions": "Ձեր շուրջ գտնվող տարածքի ցուցանակների դիրքերը.",
   "collective.areas.message.areasignsaround": "Ձեր շուրջ տարածքի ցուցանակներ չկան.",
+  "collective.areas.message.maplink": "[Քարտեզ]",
+  "collective.areas.message.maplinkhover": "Ավելացրեք %s տարածքը որպես ճանապարհային կետ ձեր քարտեզին.",
+  "collective.areas.message.mapnosign": "Այդ տարածքի ցուցանակն այլևս հնարավոր չէ գտնել.",
   "collective.areas.message.signlocation": "%1$sx=%2$s, y=%3$s, z=%4$s դիրքում. (%5$s բլոկ)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

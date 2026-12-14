@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Безименна зона",
   "collective.areas.message.areasignpositions": "Позиции на табелите за зони около теб:",
   "collective.areas.message.areasignsaround": "Няма табели за зони около теб.",
+  "collective.areas.message.maplink": "[Карта]",
+  "collective.areas.message.maplinkhover": "Добави %s като пътна точка на картата си.",
+  "collective.areas.message.mapnosign": "Тази табела за зона вече не може да бъде намерена.",
   "collective.areas.message.signlocation": "%1$sна x=%2$s, y=%3$s, z=%4$s. (%5$s блока)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

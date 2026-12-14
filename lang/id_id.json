@@ -90,8 +90,11 @@
 
   "_comment_modname_areas": "Areas",
   "collective.areas.gui.unnamedarea": "Area tanpa nama",
-  "collective.areas.message.areasignpositions": "Posisi papan area di sekitarmu:",
-  "collective.areas.message.areasignsaround": "Tidak ada papan area di sekitarmu.",
+  "collective.areas.message.areasignpositions": "Posisi papan tanda area di sekitarmu:",
+  "collective.areas.message.areasignsaround": "Tidak ada papan tanda area di sekitarmu.",
+  "collective.areas.message.maplink": "[Peta]",
+  "collective.areas.message.maplinkhover": "Tambahkan %s sebagai titik jalan ke petamu.",
+  "collective.areas.message.mapnosign": "Papan tanda area itu tidak dapat ditemukan lagi.",
   "collective.areas.message.signlocation": "%1$spada x=%2$s, y=%3$s, z=%4$s. (%5$s blok)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

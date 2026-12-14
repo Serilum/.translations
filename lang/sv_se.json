@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Namnlöst område",
   "collective.areas.message.areasignpositions": "Områdesskyltarnas positioner runt dig:",
   "collective.areas.message.areasignsaround": "Det finns inga områdesskyltar runt dig.",
+  "collective.areas.message.maplink": "[Karta]",
+  "collective.areas.message.maplinkhover": "Lägg till %s som vägpunkt på din karta.",
+  "collective.areas.message.mapnosign": "Den områdesskylten går inte längre att hitta.",
   "collective.areas.message.signlocation": "%1$svid x=%2$s, y=%3$s, z=%4$s. (%5$s block)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

@@ -90,8 +90,11 @@
 
   "_comment_modname_areas": "Areas",
   "collective.areas.gui.unnamedarea": "Izenik gabeko eremua",
-  "collective.areas.message.areasignpositions": "Inguruko eremu-seinaleen kokapenak:",
-  "collective.areas.message.areasignsaround": "Ez dago eremu-seinalerik zure inguruan.",
+  "collective.areas.message.areasignpositions": "Inguruko eremu-kartelen kokapenak:",
+  "collective.areas.message.areasignsaround": "Ez dago eremu-kartelik zure inguruan.",
+  "collective.areas.message.maplink": "[Mapa]",
+  "collective.areas.message.maplinkhover": "Gehitu %s bide-puntu gisa zure mapara.",
+  "collective.areas.message.mapnosign": "Eremu-kartel hori ezin da jada aurkitu.",
   "collective.areas.message.signlocation": "%1$shemen: x=%2$s, y=%3$s, z=%4$s. (%5$s bloke)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

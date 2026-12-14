@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "محدوده بدون نام",
   "collective.areas.message.areasignpositions": "موقعیت تابلوهای محدوده در اطراف شما:",
   "collective.areas.message.areasignsaround": "هیچ تابلوی محدوده‌ای در اطراف شما نیست.",
+  "collective.areas.message.maplink": "[نقشه]",
+  "collective.areas.message.maplinkhover": "%s را به‌عنوان نقطه‌مسیر به نقشه‌تان اضافه کنید.",
+  "collective.areas.message.mapnosign": "آن تابلوی محدوده دیگر پیدا نمی‌شود.",
   "collective.areas.message.signlocation": "%1$sدر x=%2$s, y=%3$s, z=%4$s. (%5$s بلوک)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

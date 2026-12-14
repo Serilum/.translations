@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Naamlose gebied",
   "collective.areas.message.areasignpositions": "Gebiedbord-posisies rondom jou:",
   "collective.areas.message.areasignsaround": "Daar is geen gebiedborde rondom jou nie.",
+  "collective.areas.message.maplink": "[Kaart]",
+  "collective.areas.message.maplinkhover": "Voeg %s as 'n wegpunt by jou kaart.",
+  "collective.areas.message.mapnosign": "Daardie gebiedbord kan nie meer gevind word nie.",
   "collective.areas.message.signlocation": "%1$sby x=%2$s, y=%3$s, z=%4$s. (%5$s blokke)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Adsız bölge",
   "collective.areas.message.areasignpositions": "Çevrendeki bölge tabelası konumları:",
   "collective.areas.message.areasignsaround": "Çevrende hiç bölge tabelası yok.",
+  "collective.areas.message.maplink": "[Harita]",
+  "collective.areas.message.maplinkhover": "%s bölgesini haritana yol noktası olarak ekle.",
+  "collective.areas.message.mapnosign": "O bölge tabelası artık bulunamıyor.",
   "collective.areas.message.signlocation": "%1$sx=%2$s, y=%3$s, z=%4$s konumunda. (%5$s blok)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",

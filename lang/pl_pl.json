@@ -92,6 +92,9 @@
   "collective.areas.gui.unnamedarea": "Obszar bez nazwy",
   "collective.areas.message.areasignpositions": "Pozycje tabliczek obszaru wokół ciebie:",
   "collective.areas.message.areasignsaround": "Wokół ciebie nie ma żadnych tabliczek obszaru.",
+  "collective.areas.message.maplink": "[Mapa]",
+  "collective.areas.message.maplinkhover": "Dodaj %s do swojej mapy jako punkt orientacyjny.",
+  "collective.areas.message.mapnosign": "Nie można już znaleźć tej tabliczki obszaru.",
   "collective.areas.message.signlocation": "%1$sw x=%2$s, y=%3$s, z=%4$s. (%5$s bloków)",
 
   "_comment_modname_beautifiedchatserver": "Beautified Chat Server",
