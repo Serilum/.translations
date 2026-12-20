@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "已成功刪除 %2$s 的 %1$s 個南瓜村民標籤。",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "已復原 %s 個方塊。",
   "collective.quickpaths.message.grassblocksrestored": "已復原 %s 個草方塊。",
   "collective.quickpaths.message.pathblockscreated": "已建立 %s 個方塊的路徑。若要復原，請再次右鍵點擊最後點擊的方塊。",
   "collective.quickpaths.message.shoveltoodamaged": "你的鏟子損壞得太嚴重，無法建立路徑。",

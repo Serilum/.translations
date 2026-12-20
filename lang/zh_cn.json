@@ -471,8 +471,9 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "成功为 %2$s 删除了 %1$s 个南瓜村民标签。",
 
   "_comment_modname_quickpaths": "Quick Paths",
-  "collective.quickpaths.message.grassblocksrestored": "已恢复 %s 块草方块。",
-  "collective.quickpaths.message.pathblockscreated": "已创建由 %s 块方块组成的小径。若要撤销，请再次右键单击最后点击的方块。",
+  "collective.quickpaths.message.blocksrestored": "已恢复 %s 个方块。",
+  "collective.quickpaths.message.grassblocksrestored": "已恢复 %s 个草方块。",
+  "collective.quickpaths.message.pathblockscreated": "已创建由 %s 个方块组成的小径。若要撤销，请再次右键单击最后点击的方块。",
   "collective.quickpaths.message.shoveltoodamaged": "你的锹损坏太严重，无法创建小径。",
   "collective.quickpaths.message.startingpointset": "起点已设为 %1$s, %2$s, %3$s。",
 

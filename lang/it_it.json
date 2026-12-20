@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Eliminati con successo %1$s tag pumpkillager per %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s blocchi ripristinati.",
   "collective.quickpaths.message.grassblocksrestored": "%s blocchi d'erba ripristinati.",
   "collective.quickpaths.message.pathblockscreated": "Sentiero di %s blocchi creato. Per annullare, fai di nuovo clic destro sull'ultimo blocco cliccato.",
   "collective.quickpaths.message.shoveltoodamaged": "La tua pala è troppo danneggiata per creare sentieri.",

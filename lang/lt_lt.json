@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Sėkmingai ištrintos %1$s pumpkillager žymos žaidėjui %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "Atkurta %s blokų.",
   "collective.quickpaths.message.grassblocksrestored": "Atkurta %s žolės blokų.",
   "collective.quickpaths.message.pathblockscreated": "Sukurtas %s blokų takas. Kad atšauktum, dar kartą spustelėk dešiniuoju paskutinį spustelėtą bloką.",
   "collective.quickpaths.message.shoveltoodamaged": "Tavo kastuvas per daug apgadintas, kad kurtum takus.",

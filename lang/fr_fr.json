@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "%1$s étiquettes de pumpkillager supprimées avec succès pour %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s blocs restaurés.",
   "collective.quickpaths.message.grassblocksrestored": "%s blocs d'herbe restaurés.",
   "collective.quickpaths.message.pathblockscreated": "Chemin de %s blocs créé. Pour annuler, faites à nouveau un clic droit sur le dernier bloc cliqué.",
   "collective.quickpaths.message.shoveltoodamaged": "Votre pelle est trop endommagée pour créer des chemins.",

@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Dilëwyd %1$s tag pumpkillager yn llwyddiannus ar gyfer %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "Adferwyd %s bloc.",
   "collective.quickpaths.message.grassblocksrestored": "Adferwyd %s bloc glaswellt.",
   "collective.quickpaths.message.pathblockscreated": "Crëwyd llwybr o %s bloc. I'w ddadwneud, dde-gliciwch y bloc olaf a gliciwyd eto.",
   "collective.quickpaths.message.shoveltoodamaged": "Mae eich rhaw yn rhy ddifrodedig i greu llwybrau.",

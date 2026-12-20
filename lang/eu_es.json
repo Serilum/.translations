@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "%1$s pumpkillager etiketa ondo ezabatu d(ir)a %2$s(r)entzat.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s bloke leheneratu d(ir)a.",
   "collective.quickpaths.message.grassblocksrestored": "%s belar bloke leheneratu d(ir)a.",
   "collective.quickpaths.message.pathblockscreated": "%s blokeko bidexka sortu da. Desegiteko, egin eskuineko klik berriro azkenekoz klikatutako blokean.",
   "collective.quickpaths.message.shoveltoodamaged": "Zure pala kaltetuegi dago bidexkak sortzeko.",

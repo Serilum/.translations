@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "با موفقیت %1$s برچسب pumpkillager برای %2$s حذف شد.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s بلوک بازیابی شد.",
   "collective.quickpaths.message.grassblocksrestored": "%s بلوک چمن بازیابی شد.",
   "collective.quickpaths.message.pathblockscreated": "مسیری از %s بلوک ساخته شد. برای لغو، دوباره روی آخرین بلوک کلیک‌شده راست‌کلیک کنید.",
   "collective.quickpaths.message.shoveltoodamaged": "بیل شما برای ساختن مسیر بیش از حد آسیب دیده است.",

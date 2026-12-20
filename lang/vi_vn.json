@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Đã xóa thành công %1$s thẻ pumpkillager cho %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "Đã khôi phục %s khối.",
   "collective.quickpaths.message.grassblocksrestored": "Đã khôi phục %s khối cỏ.",
   "collective.quickpaths.message.pathblockscreated": "Đã tạo lối đi gồm %s khối. Để hoàn tác, hãy nhấp chuột phải vào khối được nhấp cuối cùng một lần nữa.",
   "collective.quickpaths.message.shoveltoodamaged": "Xẻng của bạn quá hư hỏng để tạo lối đi.",

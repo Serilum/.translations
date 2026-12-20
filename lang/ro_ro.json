@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "S-au șters cu succes %1$s etichete de pumpkillager pentru %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s blocuri au fost restaurate.",
   "collective.quickpaths.message.grassblocksrestored": "%s blocuri de iarbă au fost restaurate.",
   "collective.quickpaths.message.pathblockscreated": "S-a creat o cărare de %s blocuri. Pentru a anula, fă din nou clic dreapta pe ultimul bloc selectat.",
   "collective.quickpaths.message.shoveltoodamaged": "Lopata ta este prea deteriorată pentru a crea cărări.",

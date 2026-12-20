@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Slettet %1$s pumpkillager-merker for %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s blokker gjenopprettet.",
   "collective.quickpaths.message.grassblocksrestored": "%s gressblokker gjenopprettet.",
   "collective.quickpaths.message.pathblockscreated": "Sti på %s blokker laget. For å angre, høyreklikk på den sist klikkede blokken igjen.",
   "collective.quickpaths.message.shoveltoodamaged": "Spaden din er for skadet til å lage stier.",

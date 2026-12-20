@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Sikeresen törölve %1$s pumpkillager-címke %2$s számára.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s blokk helyreállítva.",
   "collective.quickpaths.message.grassblocksrestored": "%s füves földblokk helyreállítva.",
   "collective.quickpaths.message.pathblockscreated": "%s blokkból álló ösvény létrehozva. A visszavonáshoz kattints újra jobb gombbal az utoljára kattintott blokkra.",
   "collective.quickpaths.message.shoveltoodamaged": "Az ásód túl sérült ösvények létrehozásához.",

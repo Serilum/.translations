@@ -471,7 +471,8 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Паспяхова выдалена %1$s pumpkillager-тэгаў для %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
-  "collective.quickpaths.message.grassblocksrestored": "Адноўлена блокаў зямлі: %s.",
+  "collective.quickpaths.message.blocksrestored": "Адноўлена блокаў: %s.",
+  "collective.quickpaths.message.grassblocksrestored": "Адноўлена блокаў зямлі з дзёрнам: %s.",
   "collective.quickpaths.message.pathblockscreated": "Створана сцяжына з %s блокаў. Каб адмяніць, зноў пстрыкніце правай кнопкай па апошнім націснутым блоку.",
   "collective.quickpaths.message.shoveltoodamaged": "Ваша рыдлёўка надта пашкоджана, каб ствараць сцяжыны.",
   "collective.quickpaths.message.startingpointset": "Пачатковая кропка зададзена на %1$s, %2$s, %3$s.",

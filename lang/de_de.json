@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "%1$s Pumpkillager-Markierungen für %2$s erfolgreich gelöscht.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s Blöcke wiederhergestellt.",
   "collective.quickpaths.message.grassblocksrestored": "%s Grasblöcke wiederhergestellt.",
   "collective.quickpaths.message.pathblockscreated": "Pfad aus %s Blöcken erstellt. Zum Rückgängigmachen klicke erneut mit Rechtsklick auf den zuletzt angeklickten Block.",
   "collective.quickpaths.message.shoveltoodamaged": "Deine Schaufel ist zu beschädigt, um Pfade zu erstellen.",

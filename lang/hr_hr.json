@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Uspješno izbrisano %1$s oznaka pumpkillagera za igrača %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s blokova obnovljeno.",
   "collective.quickpaths.message.grassblocksrestored": "%s blokova trave obnovljeno.",
   "collective.quickpaths.message.pathblockscreated": "Stvoren put od %s blokova. Za poništavanje ponovno desnim klikom klikni posljednji kliknuti blok.",
   "collective.quickpaths.message.shoveltoodamaged": "Tvoja lopata previše je oštećena za stvaranje putova.",

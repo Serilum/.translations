@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Foram eliminadas com sucesso %1$s etiquetas de pumpkillager de %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s blocos restaurados.",
   "collective.quickpaths.message.grassblocksrestored": "%s blocos de relva restaurados.",
   "collective.quickpaths.message.pathblockscreated": "Caminho de %s blocos criado. Para desfazer, clica novamente com o botão direito no último bloco clicado.",
   "collective.quickpaths.message.shoveltoodamaged": "A tua pá está demasiado danificada para criar caminhos.",

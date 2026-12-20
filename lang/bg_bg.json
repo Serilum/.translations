@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Успешно изтрити %1$s етикета на pumpkillager за %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s блока бяха възстановени.",
   "collective.quickpaths.message.grassblocksrestored": "%s тревисти блока бяха възстановени.",
   "collective.quickpaths.message.pathblockscreated": "Беше създадена пътека от %s блока. За да отмениш, кликни отново с десен бутон върху последния кликнат блок.",
   "collective.quickpaths.message.shoveltoodamaged": "Лопатата ти е твърде повредена, за да създава пътеки.",

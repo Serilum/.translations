@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Veiksmīgi izdzēstas %1$s pumpkillager iezīmes spēlētājam %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s bloki atjaunoti.",
   "collective.quickpaths.message.grassblocksrestored": "%s zāles bloki atjaunoti.",
   "collective.quickpaths.message.pathblockscreated": "Izveidota %s bloku taka. Lai atsauktu, vēlreiz ar labo pogu noklikšķini uz pēdējā noklikšķinātā bloka.",
   "collective.quickpaths.message.shoveltoodamaged": "Tava lāpsta ir pārāk bojāta, lai veidotu takas.",

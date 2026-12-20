@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Tog bort %1$s pumpkillager-taggar för %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s block återställdes.",
   "collective.quickpaths.message.grassblocksrestored": "%s gräsblock återställdes.",
   "collective.quickpaths.message.pathblockscreated": "En stig på %s block skapades. För att ångra, högerklicka på det senast klickade blocket igen.",
   "collective.quickpaths.message.shoveltoodamaged": "Din spade är för skadad för att skapa stigar.",

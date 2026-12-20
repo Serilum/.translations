@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Διαγράφηκαν με επιτυχία %1$s ετικέτες pumpkillager για τον %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s κύβοι αποκαταστάθηκαν.",
   "collective.quickpaths.message.grassblocksrestored": "%s Κύβοι Γρασιδιού αποκαταστάθηκαν.",
   "collective.quickpaths.message.pathblockscreated": "Δημιουργήθηκε μονοπάτι από %s κύβους. Για αναίρεση, κάνε ξανά δεξί κλικ στον τελευταίο κύβο που πάτησες.",
   "collective.quickpaths.message.shoveltoodamaged": "Το φτυάρι σου είναι πολύ φθαρμένο για να φτιάξει μονοπάτια.",

@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Успішно видалено мітки пумпкіллагерів (%1$s) для %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "Відновлено блоків: %s.",
   "collective.quickpaths.message.grassblocksrestored": "Відновлено трав'яних блоків: %s.",
   "collective.quickpaths.message.pathblockscreated": "Створено стежку з %s блоків. Щоб скасувати, знову клацніть правою кнопкою по останньому клацнутому блоці.",
   "collective.quickpaths.message.shoveltoodamaged": "Ваша лопата надто пошкоджена, щоб створювати стежки.",

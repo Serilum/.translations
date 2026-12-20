@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Úspěšně smazáno %1$s značek pumpkillagera pro hráče %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "Obnoveno %s bloků.",
   "collective.quickpaths.message.grassblocksrestored": "Obnoveno %s bloků trávníku.",
   "collective.quickpaths.message.pathblockscreated": "Vytvořena pěšina z %s bloků. Pro vrácení znovu klikni pravým tlačítkem na naposledy kliknutý blok.",
   "collective.quickpaths.message.shoveltoodamaged": "Tvoje lopata je příliš poškozená na vytváření pěšin.",

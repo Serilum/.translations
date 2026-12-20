@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Eyddi %1$s pumpkillager-merkjum fyrir %2$s með góðum árangri.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s kubbar endurheimtir.",
   "collective.quickpaths.message.grassblocksrestored": "%s graskubbar endurheimtir.",
   "collective.quickpaths.message.pathblockscreated": "Stígur úr %s kubbum búinn til. Til að afturkalla, hægrismelltu aftur á síðasta kubbinn sem smellt var á.",
   "collective.quickpaths.message.shoveltoodamaged": "Skóflan þín er of skemmd til að búa til stíga.",

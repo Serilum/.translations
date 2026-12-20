@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "%1$s pumpkillager-tags succesvol verwijderd voor %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s blokken hersteld.",
   "collective.quickpaths.message.grassblocksrestored": "%s grasblokken hersteld.",
   "collective.quickpaths.message.pathblockscreated": "Pad van %s blokken aangelegd. Om ongedaan te maken, klik nogmaals met rechts op het laatst aangeklikte blok.",
   "collective.quickpaths.message.shoveltoodamaged": "Je schep is te beschadigd om paden aan te leggen.",

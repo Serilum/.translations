@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "%2$s үшін %1$s pumpkillager тегі сәтті жойылды.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s блок қалпына келтірілді.",
   "collective.quickpaths.message.grassblocksrestored": "%s шым блогы қалпына келтірілді.",
   "collective.quickpaths.message.pathblockscreated": "%s блоктан соқпақ салынды. Болдырмау үшін соңғы басылған блокты қайта оң жақпен басыңыз.",
   "collective.quickpaths.message.shoveltoodamaged": "Күрегіңіз соқпақ салуға тым тозған.",

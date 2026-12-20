@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "%1$s pumpkillager-etikette vir %2$s suksesvol uitgevee.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s blokke herstel.",
   "collective.quickpaths.message.grassblocksrestored": "%s Grasblokke herstel.",
   "collective.quickpaths.message.pathblockscreated": "Pad van %s blokke geskep. Om ongedaan te maak, regsklik weer op die laaste geklikte blok.",
   "collective.quickpaths.message.shoveltoodamaged": "Jou Graaf is te beskadig om paaie te skep.",

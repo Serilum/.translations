@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "%2$s님의 pumpkillager 태그 %1$s개를 성공적으로 삭제했습니다.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "블록 %s개를 복구했습니다.",
   "collective.quickpaths.message.grassblocksrestored": "잔디 블록 %s개를 복구했습니다.",
   "collective.quickpaths.message.pathblockscreated": "%s개 블록의 길을 만들었습니다. 되돌리려면 마지막으로 클릭한 블록을 다시 우클릭하세요.",
   "collective.quickpaths.message.shoveltoodamaged": "삽이 너무 손상되어 길을 만들 수 없습니다.",

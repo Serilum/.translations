@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Mängija %2$s jaoks kustutati edukalt %1$s pumpkillageri silti.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "%s plokki taastatud.",
   "collective.quickpaths.message.grassblocksrestored": "%s muruplokki taastatud.",
   "collective.quickpaths.message.pathblockscreated": "Loodi %s plokist koosnev rada. Tühistamiseks paremklõpsa uuesti viimati klõpsatud plokki.",
   "collective.quickpaths.message.shoveltoodamaged": "Sinu labidas on radade loomiseks liiga kahjustatud.",

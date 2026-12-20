@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Pomyślnie usunięto %1$s znaczników pumpkillagera dla gracza %2$s.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "Przywrócono %s bloków.",
   "collective.quickpaths.message.grassblocksrestored": "Przywrócono %s bloków trawy.",
   "collective.quickpaths.message.pathblockscreated": "Utworzono ścieżkę z %s bloków. Aby cofnąć, kliknij ponownie prawym przyciskiem ostatnio kliknięty blok.",
   "collective.quickpaths.message.shoveltoodamaged": "Twoja łopata jest zbyt zniszczona, aby tworzyć ścieżki.",

@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "تم حذف %1$s من علامات البمبكلجر لصالح %2$s بنجاح.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "تمت استعادة %s كتلة.",
   "collective.quickpaths.message.grassblocksrestored": "تمت استعادة %s كتلة عشب.",
   "collective.quickpaths.message.pathblockscreated": "تم إنشاء مسار من %s كتلة. للتراجع، انقر بالزر الأيمن على آخر كتلة نقرتَ عليها مجددًا.",
   "collective.quickpaths.message.shoveltoodamaged": "مجرفتك متضررة جدًا بحيث لا يمكنها إنشاء مسارات.",

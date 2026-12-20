@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "Հաջողությամբ ջնջվեց %1$s pumpkillager պիտակ %2$s-ի համար.",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "Վերականգնվեց %s բլոկ.",
   "collective.quickpaths.message.grassblocksrestored": "Վերականգնվեց %s խոտածածկ բլոկ.",
   "collective.quickpaths.message.pathblockscreated": "Ստեղծվեց %s բլոկից արահետ. Չեղարկելու համար նորից աջ սեղմեք վերջին սեղմված բլոկի վրա.",
   "collective.quickpaths.message.shoveltoodamaged": "Ձեր բահը չափազանց վնասված է արահետներ ստեղծելու համար.",

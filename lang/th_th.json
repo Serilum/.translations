@@ -471,6 +471,7 @@
   "collective.pumpkillagersquest.message.successfullydeletedpumpkillager": "ลบแท็กพัมพ์คิลเลเจอร์ %1$s รายการสำหรับ %2$s เรียบร้อยแล้ว",
 
   "_comment_modname_quickpaths": "Quick Paths",
+  "collective.quickpaths.message.blocksrestored": "คืนสภาพ %s บล็อกแล้ว",
   "collective.quickpaths.message.grassblocksrestored": "คืนสภาพบล็อกหญ้า %s บล็อกแล้ว",
   "collective.quickpaths.message.pathblockscreated": "สร้างเส้นทาง %s บล็อกแล้ว หากต้องการเลิกทำ คลิกขวาที่บล็อกที่คลิกล่าสุดอีกครั้ง",
   "collective.quickpaths.message.shoveltoodamaged": "พลั่วของคุณเสียหายเกินกว่าจะสร้างเส้นทางได้",
